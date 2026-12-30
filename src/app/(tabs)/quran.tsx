@@ -12,8 +12,8 @@ import { router } from "expo-router";
 import { BookOpen, Play } from "lucide-react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-import quranData from "../../constants/quran.json";
-import SearchBar from "../components/common/searchBar";
+import quranData from "@/constants/quran.json";
+import SearchBar from "@/components/common/searchBar";
 
 type Ayah = {
   number: number;
@@ -34,6 +34,7 @@ type Surah = {
   englishNameTranslation: string;
   revelationType: string;
   ayahs: Ayah[];
+  search_keywords?: string[];
 };
 
 export default function Quran() {
@@ -53,19 +54,23 @@ export default function Quran() {
     }
   }, []);
 
-  const filteredSurahs = useMemo(() => {
-    const query = search.trim().toLowerCase();
+const filteredSurahs = useMemo(() => {
+  const query = search.trim().toLowerCase();
 
-    if (!query) return surahs;
+  if (!query) return surahs;
 
-    return surahs.filter(
-      (surah) =>
-        surah.number.toString().includes(query) ||
-        surah.name.toLowerCase().includes(query) ||
-        surah.englishName.toLowerCase().includes(query) ||
-        surah.englishNameTranslation.toLowerCase().includes(query)
+  return surahs.filter((surah) => {
+    return (
+      surah.number.toString().includes(query) ||
+      surah.name.toLowerCase().includes(query) ||
+      surah.englishName.toLowerCase().includes(query) ||
+      surah.englishNameTranslation.toLowerCase().includes(query) ||
+      surah.search_keywords?.some((keyword) =>
+        keyword.toLowerCase().includes(query)
+      )
     );
-  }, [search, surahs]);
+  });
+}, [search, surahs]);
 
   return (
     <SafeAreaView
@@ -85,7 +90,7 @@ export default function Quran() {
           </View>
         ) : (
           <>
-            <SearchBar search={search} setSearch={setSearch} />
+            <SearchBar title="Search Surah" search={search} setSearch={setSearch} />
 
             {search.length > 0 && (
               <Text style={styles.resultText}>
@@ -126,7 +131,7 @@ export default function Quran() {
                         style={[styles.actionBtn, styles.readBtn]}
                         onPress={() =>
                           router.push(
-                            `../../components/screen/quran/surah/page/${item.number}`
+                            `/screen/quran/surah/page/${item.number}`
                           )
                         }
                       >
@@ -139,7 +144,7 @@ export default function Quran() {
                         style={[styles.actionBtn, styles.playBtn]}
                         onPress={() =>
                           router.push(
-                            `../../components/screen/quran/audio/page/${item.number}`
+                            `/screen/quran/audio/page/${item.number}`
                           )
                         }
                       >

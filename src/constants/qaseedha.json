@@ -1,0 +1,889 @@
+{
+
+    "list_items": [
+      {
+        "id": 1,
+        "text": "തവസ്സുൽ ബൈത്ത്കൾ",
+        "has_arrow": true,
+        "search_keywords":["thavassul baithukal", "baithukal"],
+        "sub_list_items": [
+      {
+        "id": 1,
+        "text": "തവസ്സുൽ നബി (മക്കത്തുദിത്ത് )",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/thavassul_nabi.pdf",
+        "search_keywords":["thavassul nabi"]
+      },
+      {
+        "id": 2,
+        "text": "ആദി അവ്വൽ",
+        "has_arrow": false,
+        "search_keywords":["adi avval"],
+        "pdf_url": "@/src/pdf/adhi_avval.pdf"
+      },
+      {
+        "id": 3,
+        "text": "ഐലക്കാട് തവസ്സുൽ ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/adhi_avval.pdf",
+        "search_keywords":["ilakkad thavassul baithu", "thavassul baith"]
+      },
+      {
+        "id": 4,
+        "text": "അജ്മീർ ഖാജ ബൈത്ത്  (നളന്തൽ മദഹ)",
+        "has_arrow": false,
+        "usb_text":
+
+        {
+  "title": "توسل بالشيخ معين الدين الحبشي الأجميري",
+  "subtitle": [
+    "الى حضرة سيدنا محمد صلى الله عليه وسلم والى حضرة الشيخ",
+    "معين الدين الحبشي الأجميري رضي الله عنه الفاتحة"
+  ],
+  "highlighted_section": [
+    {
+      "line_1": "صَلاةُ الله سَلامُ الله",
+      "line_2": "عَلَى طَهَ رَسُولِ الله"
+    },
+    {
+      "line_1": "صَلاةُ الله سَلامُ الله",
+      "line_2": "عَلَى يس حَبِيبِ الله"
+    }
+  ],
+  "verses": [
+    {
+      "first_half": "نَظَمْتُ الْمَدْحَ يَا اللَّهُ",
+      "second_half": "بِعَوْنٍ مِنْكَ يَا اللَّهُ"
+    },
+    {
+      "first_half": "رَجَوْتُ الْفَضْلَ يَا اللَّهُ",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "بِمَنِّكَ رَبِّ فَاغْفِرْ لِي",
+      "second_half": "ذُنُوبِي الْعَيْبَ وَاسْتُرْ لِي"
+    },
+    {
+      "first_half": "أَطِلْ فِي الْخَيْرِ آجَالِي",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "عَنِ الْحَسَّادِ وَالظَّلَم",
+      "second_half": "وَسَلِّمْنِي وَذُلِّهِم"
+    },
+    {
+      "first_half": "وَخَلِّصْنِي عَنِ الْهُدُم",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَوَسِّعْ رِزْقَ يَا رَبِّي",
+      "second_half": "مَرَامِي اقْضِ لِي إِرْبِي"
+    },
+    {
+      "first_half": "عَنِ الْأَدْنَاسِ قِ قَلْبِي",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "بِحُبِّكَ أَذْفِنِي رَاحَا",
+      "second_half": "وَخَيْرَ الْعَمَلِ إِصْلَاحَا"
+    },
+    {
+      "first_half": "إِلَهِي آتِنِي لَاحَا",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَخَفِّفْ سَكْرَةَ الْمَوْتِ",
+      "second_half": "جُدِ التَّوْحِيدَ لِلْفَوْتِ"
+    },
+     {
+      "first_half": "قَبِيحِ الْهَوْلِ لِي يَأْتِي",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَيَسِّرْ سُولَ مَلَكَيْنِ",
+      "second_half": "أَنِلْنِي فَوْزَ دَارَيْنِ"
+    },
+    {
+      "first_half": "كَذَا اغْفِرْ ذَنْبَ أَبَوَيْنِ",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَأُسْتَاذٍ وَإِخْوَانٍ",
+      "second_half": "وَزَوْجَاتٍ وَوِلْدَانٍ"
+    },
+    {
+      "first_half": "وَتَالِي الْمَدْحِ خُلَّاتٍ",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "تَقَبَّلْ رَبِّ دَعْوَانِي",
+      "second_half": "وَأَصْلِحْ كُلَّ طَاعَاتٍ"
+    },
+    {
+      "first_half": "وَأَدْخِلْنِي بِجَنَّاتٍ",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَحَسِّنْ مَا رَآهُ عَلَيَّ",
+      "second_half": "بِحُسْنٍ زَائِدٍ أَمَلِي"
+    },
+    {
+      "first_half": "فَخَتْمِي الْمَدْحِ غَدْ شَكْلِي",
+      "second_half": "بِجَاهِ الشَّيْخِ أَجْمِيرِي"
+    },
+    {
+      "first_half": "وَصَلِّ سَلِّمَنْ عَلَى",
+      "second_half": "مُحَمَّدٍ الشَّفِيعِ وِلَا"
+    },
+    {
+      "first_half": "وَآلِ الصَّحْبِ مَنْ تَلَا",
+      "second_half": "مُعِينُ الدِّينِ أَجْمِيرِي"
+    }
+  ]
+},
+        
+        "search_keywords": ["ajmeer kaja baith", "kaja baith"]
+      },
+      {
+        "id": 5,
+        "text": "അജ്മീർ ഖാജ ബൈത്ത് (ബി തഹ്മീദിൽ വ തശ്ഖീരിൽ)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/ajmeer_kaja.pdf",
+        "search_keywords":["ajmeer kaja baith", "kaja baith"]
+      },
+      {
+        "id": 6,
+        "text": "CM തവസ്സുൽ ബൈത്ത് (ലാ ഇലാഹ ഇല്ലല്ലാഹ്)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/cm_thavassul_baith.pdf",
+        "search_keywords":["cm thavassul baith", "thavassul baith"]
+      },
+      {
+        "id": 7,
+        "text": "CM തവസ്സുൽ ബൈത്ത് (നഹ്മദുല്ലാഹ്)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/adhi_avval.pdf",
+        "search_keywords":["cm thavassul baith", "thavassul baith"]
+      },
+      {
+        "id": 8,
+        "text": "ഇമാം ബുഖാരി തവസ്സുൽ ബൈത്ത്",
+        "has_arrow": false,
+        "search_keywords": ["imam bukari thavasssul baith", "bukari thavasssul baith", "thavassul baith"],
+        "sub_text":
+        {
+  "title": "فتح اللطيف الباري في التوسل بالإمام البخاري رضي الله عنه",
+  "highlighted_section": [
+    {
+      "line_1": "صَلَاةُ اللَّهِ سَلَامُ اللَّهِ",
+      "line_2": "عَلَى طَهَ رَسُولِ اللَّهِ"
+    },
+    {
+      "line_1": "رِضَاءُ اللَّهِ وَرَحْمَتُهُ",
+      "line_2": "عَلَى الْخَيْرِ الْبُخَارِيِّ"
+    }
+  ],
+  "verses": [
+    {
+      "first_half": "تَوَسَّلْنَا بِبُكْرِيٍّ",
+      "second_half": "وَبِاسْمِ رَبِّنَا الْحَيِّ"
+    },
+    {
+      "first_half": "وَبِالْقُطْبِ الْإِلَيِّ",
+      "second_half": "وَقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "إِلَهِي اكْشِفِ الْغَمَا",
+      "second_half": "وَعَنَّا فَرِّجِ الْهَمَّا"
+    },
+    {
+      "first_half": "وَأَعْطِ الصَّبْرَ وَالْهِمَّةَ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+     {
+      "first_half": "وَدَمِّرْ كُلَّ حُسَّادٍ",
+      "second_half": "وَنَمَّامٍ وَعُنَّادٍ"
+    },
+    {
+      "first_half": "وَذِي ظُلْمٍ وَإِفْسَادٍ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "إِلَهِي اقْضِ حَاجَاتٍ",
+      "second_half": "وَوَفِّقْنَا لِمَرْضَاتٍ"
+    },
+    {
+      "first_half": "وَحَجٍّ وَزِيَارَاتٍ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "أَيَا رَبَّ الْبَرِيَّاتِ",
+      "second_half": "أَزِلْ عَنَّا الْبَلِيَّاتِ"
+    },
+    {
+      "first_half": "وَآفَاتٍ وَعَاهَاتٍ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "وَوَفِّقْنَا لِتَعْلِيمٍ",
+      "second_half": "وَتَدْرِيسٍ وَتَفْهِيمٍ"
+    },
+     {
+      "first_half": "وَتَعْلِيمٍ وَتَسْلِيمٍ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "بِلُطْفٍ مِنْكَ عَامِلْنَا",
+      "second_half": "بِفَتْحٍ مِنْكَ عَجِّلْنَا"
+    },
+    {
+      "first_half": "وَخَلِّصْنَا وَأَكْرِمْنَا",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "قِنَا وَسَاوِسَ الشَّيْطَانْ",
+      "second_half": "أَجِرْنَا مِنْهُ يَا رَحْمَنْ"
+    },
+    {
+      "first_half": "وَأَنْقِذْنَا مِنَ النِّيرَانْ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "وَصُنْ يَا رَبِّ عَنْ دَيْنٍ",
+      "second_half": "وَعَنْ سِحْرٍ وَعَنْ غَيْنٍ"
+    },
+    {
+      "first_half": "وَمِنْ غَدْرٍ وَمِنْ غَبْنٍ",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "وَأَعْطِ النَّفْسَ تَقْوَاهَا",
+      "second_half": "وَتَزْكِيَةً وَجَمِّلْهَا"
+    },
+    {
+      "first_half": "بِعَافِيَةٍ وَكَمِّلْهَا",
+      "second_half": "بِقُدْوَتِنَا الْبُخَارِيِّ"
+    },
+    {
+      "first_half": "وَصَلِّ عَلَى النَّبِيِّ الْهَادِي",
+      "second_half": "وَأَصْحَابٍ وَأَجْنَادِ"
+    },
+    {
+      "first_half": "وَأَبْدَالٍ وَأَوْتَادِ",
+      "second_half": "وَقُدْوَتِنَا الْبُخَارِيِّ"
+    }
+  ],
+   "attribution": [
+    "بقلم أحقر الورى محمد باقوي مندمبريمي",
+    "منظمة الطلبة لكلية الإمام البخاري للدعوة الإسلامية"
+  ]
+}
+      },
+      {
+        "id": 9,
+        "text": "കണ്ടൂർ തവസ്സുൽ",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/kudoor_usthathu.pdf",
+        "search_keywords":["kandoor thavassul"]
+      },
+      {
+        "id": 10,
+        "text": "മമ്പുറം ബൈത്ത് (മമ്പുറം ഖുതുബുസ്സമാനി)",
+        "has_arrow": false,
+     
+          "sub_text": [
+    [
+      "മഹ്റൂം ഖുത്ബുസ്സമാനി സയ്യിദിലവി തങ്ങളെ",
+      "ജാഹ് ബറകത്ത് കൊണ്ട് കാക്ക റബ്ബേ ഞങ്ങളെ",
+      "നല്ല വഴിയിൽ ആക്കിടേണ നല്ലവർ പിന്നാലെ",
+      "നമയൊരെ ചെയ്തു തീനു പോക്കിട് ഫർലാലെ"
+    ],
+    [
+      "കോളികേട്ട മാരികൾ പെരുത്ത ഇക്കാലത്തു",
+      "കേമരം തങ്ങളെ കാവൽ ഏകിട് പെരുത്ത",
+      "കശ്ഫ് കുറാമത്ത് ഏറെ ഏറിയ പുണ്ണാരെ",
+      "സയ്യിദരന്മാർഗ്ഗമിൽ നീ ചേർത്തണേ സത്താറ"
+    ],
+    [
+      "റെയ്റ്റ് കുറ്റും മൂത്ത പാപിയുടെ ഖൽബുകത്തെ",
+      "കുറ്റമറ്റാക്കിടേണ മഹ്റൂത്തെ മൂത്ത",
+      "മികവരാം ഖുത്ബോരെ തെളിവുറ്റ പുമുഖത്തെ"
+    ],
+    [
+      "തമ്പുരാനെ കാട്ടിടേണ പിള്ളേരിൽ മികത്തെ"
+    ],
+    [
+      "അശ്റഫുൽ ഖൽബായ ത്വാഹാ തങ്ങളിൽ സ്വലാത്തെ"
+    ],
+    [
+      "കൂടെ റസ്ലീം ചെയ്യുണേ വാ-ഹുസ്നെ ഖാതിമത്തെ"
+    ]
+  ],
+
+      
+         
+        "search_keywords":["mamburam baith"]
+      },
+      {
+        "id": 11,
+        "text": "മമ്പുറം തങ്ങൾ തവസ്സുൽ (സല്ലി വ സല്ലി മൽ)",
+        "has_arrow": false,
+        "search_keywords": ["mamburam thagal thavassul ", "thagal thavassul"],
+       "sub_text": {
+  "title": "قصيدة التوسل",
+  "subtitle": "بالسيد العلوي المنفري",
+  "highlighted_section": [
+    "صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا الْقَوِي",
+    "وَالْآلِ وَالْأَتْبَاعِ ثُمَّ السَّيِّدِ الْعَلَوِي"
+  ],
+  "verses": [
+    {
+      "first_half": "يَا رَبَّنَا عَبْدٌ بِبَابِكَ وَاقِفٌ يَرْجُو الْعَطَا",
+      "second_half": "فَاغْفِرْ لَهُ لَا تَطْرُدَنْ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَغَيْرُ قَرْعِ الْبَابِ قَطُّ مَا لَهُ مِنْ حِيلَةٍ",
+      "second_half": "فَلَا تَرُدَّنْ كَفَّهُ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَفِّقْ لَنَا عَلَى جَمِيعِ الْخَيْرِ يَا رَحْمَانَنَا",
+      "second_half": "وَجُدْ بِمَا تَرْضَى بِحَقِّ السَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَاشْغَلْ بِتَفْتِيشِ عُيُوبِ النَّفْسِ عَنْ أَغْيَارِنَا",
+      "second_half": "طَهِّرْ قُلُوبَنَا بِحَقِّ السَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَارْزُقْ لَنَا مِنْ حَيْثُ أَنْ لَمْ تَحْتَسِبْ وَاسْمَحْ لَنَا",
+      "second_half": "بِمَخْرَجٍ عَنْ ضِيقَةٍ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "غُمُومَنَا اكْشِفْ رَاحِمَ الْمِسْكِينِ جُدْنَا بِالشِّفَا",
+      "second_half": "عَنِ الْأَطِبَّا أَغْنِنَا بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَعَيْنِ مِعْيَانٍ قِنَا وَشَرَّ كُلِّ حَاسِدٍ",
+      "second_half": "وَشَرَّ إِبْلِيسِ كَذَا بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَامْنَعْ لِسَانًا نَاطِقًا بِالشَّرِّ فِينَا رَاحِمِي",
+      "second_half": "وَكُفَّ كُلَّ سَارِقٍ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "بِكَامِلِ التَّفْوِيضِ تَدْبِيرًا أَزِلْ عَنْ قَلْبِنَا",
+      "second_half": "كَيْ نَرْتَضِي عِنْدَ اللِّقَا بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "أَوْصِلْ إِلَيْنَا كُلَّ مَطْلُوبٍ سَرِيعًا سَيِّدِي",
+      "second_half": "كُلَّ مُصِيبَاتٍ قِنَا بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَأَحْيِنَا إِذْ كَانَ خَيْرًا فِي الْحَيَاةِ رَبَّنَا",
+      "second_half": "بِأَفْضَلِ الذِّكْرِ أَمِتْ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَلَقِّنِ الْحُجَّةَ فِي الْقَبْرِ إِذَا مَا نُسْأَلُ",
+      "second_half": "وَحِينَ بَعْثٍ طَمْئِنَنْ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَلَا تَرُدَّنْ عَنْ حِيَاضِ الْمُصْطَفَى خَيْرِ الْوَرَى",
+      "second_half": "شَفِّعْهُ فِينَا رَاحِمِي بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "وَثَبِّتَنْ أَقْدَامَنَا عَلَى الصِّرَاطِ حِينَمَا",
+      "second_half": "نَمْشِي عَلَيْهِ خَالِقِي بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "عُيُونَنَا بِالْأَصْلِ وَالْفَضْلِ وَأَحْبَابٍ لَنَا",
+      "second_half": "أَقْرِرْ بِنَظْرِ وَجْهِكَ بِالسَّيِّدِ الْعَلَوِي"
+    },
+    {
+      "first_half": "يَا رَبِّ صَلِّ وَسَلِّمَنْ عَلَى النَّبِيِّ مُحَمَّدٍ",
+      "second_half": "وَآلِهِ وَالْأَصْحَابِ ثُمَّ السَّيِّدِ الْعَلَوِي"
+    }
+  ]
+}
+      },
+      {
+        "id": 12,
+        "text": "മമ്പുറം തങ്ങൾ തവസ്സുൽ (യാ മൻ ഷാദാ)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/maburam_thagal_thavassul.pdf",
+        "search_keywords":["mamburam thagal thavassul ", "thagal thavassul"]
+      },
+      {
+        "id": 13,
+        "text": "മുത്തുപ്പേട്ട  തവസ്സുൽ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/muthu_petta_thavassul.pdf",
+        "search_keywords":["muthuppetta thavassul", "thavassul"]
+      },
+      {
+        "id": 14,
+        "text": "മുത്തുപ്പേട്ട  തവസ്സുൽ (ശംസുൽ ഉലമ)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/muthu_petta_thavasul_shamsul.pdf",
+        "search_keywords":["muthupetta thavassul"]
+      },
+      {
+        "id": 15,
+        "text": "നാഗൂർ  തവസ്സുൽ (യാ റബ്ബി സല്ലി)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/nagoor_thavassul_shmasul_ulama.pdf",
+        "search_keywords":["nagoor thavassul"]
+      },
+      {
+        "id": 16,
+        "text": "നാഗൂർ  തവസ്സുൽ (യാ സയ്യിദി)",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/nagoor_thavasul_yasayyidhi.pdf",
+       "search_keywords":["nagoor thavassul"]
+      },
+      {
+        "id": 17,
+        "text": "OK ഉസ്താദ് തവസ്സുൽ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/ok_usthad_thavassul.pdf",
+        "search_keywords":["ok usthadh thavassul", "usthad thavassul"]
+       
+      },
+      {
+        "id": 18,
+        "text": "OK ഉസ്താദ് തവസ്സുൽ (വലിയുൽ ആബിദീൻ ലില്ലാഹ്)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/adhi_avval.pdf",
+        "search_keywords":["ok usthadh thavassul", "usthad thavassul"]
+      },
+      {
+        "id": 19,
+        "text": "ശാഫി ഇമാം തവസ്സുൽ",
+        "has_arrow": false,
+        "search_keywords":["shafi imam thavasul", "imam thavssul"],
+        "sub_text":
+        {
+  "title": "قصيدة التوسل",
+  "subtitle": "بالإمام محمد بن إدريس الشافعي",
+  "highlighted_section": [
+    "صَلِّ وَسَلِّمْ دَائِمًا عَلَى النَّبِيِّ الشَّافِعِ",
+    "وَالْآلِ وَالْأَصْحَابِ أَيْضًا وَالْإِمَامِ الشَّافِعِي"
+  ],
+  "verses": [
+    {
+      "first_half": "يَا رَبَّنَا عَبْدٌ بِبَابِكَ وَاقِفٌ يَرْجُو الْعَطَا",
+      "second_half": "فَاغْفِرْ لَهُ لَا تَطْرُدَنْهُ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَغَيْرَ قَرْعِ الْبَابِ قَطُّ مَا لَهُ مِنْ حِيلَةٍ",
+      "second_half": "فَارْفَعْ كَفَّ لَا تَرُدَّنْ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَفِّقْ لَنَا عَلَى جَمِيعِ الْخَيْرِ يَا رَحْمَانَنَا",
+      "second_half": "وَجُدْ بِمَا يُرْضِيكَ عَنَّا بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَاشْغَلْ بِتَفْتِيشِ عُيُوبِ النَّفْسِ عَنْ أَغْيَارِنَا",
+      "second_half": "وَفِّقْ لِتَطْهِيرِ الْقُلُوبِ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَارْزُقْ لَنَا مِنْ حَيْثُ أَنْ لَمْ تَحْتَسِبْ وَاسْمَحْ لَنَا",
+      "second_half": "بِمَخْرَجٍ عَنْ كُلِّ ضِيقٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+      {
+      "first_half": "وَاكْشِفْ أَذَانَا رَاحِمَ الْمِسْكِينِ وَامْنَحْ بِالشِّفَا",
+      "second_half": "وَأَغْنِ عَنْ بَابِ الْأَطِبَّا بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَعَيْنِ مِعْيَانٍ قِنَا وَشَرَّ كُلِّ حَاسِدٍ",
+      "second_half": "وَشَرَّ إِبْلِيسِ وَجُنْدٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَسَاحِرٍ وَفَاجِرٍ وَامْنَعْ أَكُفَّ الظَّالِمِيـ",
+      "second_half": "ـنَ وَعَدُوٍّ وَجَرِيءٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَامْنَعْ لِسَانًا نَاطِقًا بِالشَّرِّ فِينَا سَيِّدِي",
+      "second_half": "وَكُفَّ أَيْدِي السَّارِقِينَ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "بِكَامِلِ التَّفْوِيضِ تَدْبِيرًا أَزِلْ عَنْ قَلْبِنَا",
+      "second_half": "كَيْ نَرْتَضِي كُلَّ الْقَضَاءِ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "أَوْصِلْ إِلَيْنَا كُلَّ مَطْلُوبٍ سَرِيعًا رَاحِمِي",
+      "second_half": "وَادْفَعْ مُصِيبَاتٍ جَمِيعًا بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "لَكِنْ إِذَا مَا كَانَ فِيهَا الْخَيْرُ فَارْزُقْهَا لَنَا",
+      "second_half": "وَاقْرُنْ بِهَا تَوْفِيقَ صَبْرٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "وَأَحْيِنَا إِذْ كَانَ خَيْرًا فِي الْحَيَاةِ رَبَّنَا",
+      "second_half":  "تَوَفَّنَا حِينَ الصَّلَاحِ بِالْإِمَامِ الشَّافِعِي"
+    },
+
+    {
+      "first_half":  "لَقِّنْ لَنَا الْحُجَّةَ فِي الْقَبْرِ إِذَا مَا نُسْأَلُ",
+      "second_half": "وَيَوْمَ بَعْثٍ طَمْئِنَنَّا بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half":  "وَلَا تَرُدَّنَّ عَنْ حِيَاضِ الْمُصْطَفَى خَيْرِ الْوَرَى",
+      "second_half": "شَفِّعْهُ فِينَا يَوْمَ حَشْرٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half":  "وَثَبِّتَنْ أَقْدَامَنَا عَلَى الصِّرَاطِ حِينَمَا",
+      "second_half": "نَسِيرُ لَا تُزْلِقْ لِنَارٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "بِجُبُّوحَةِ الْجَنَّاتِ أَدْخِلْنَا وَأَحْبَابًا لَنَا",
+      "second_half": "وَأَنْكِحَنَّا خَيْرَ حُورٍ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half":  "عُيُونَنَا بِالْأَصْلِ وَالْفَضْلِ وَأَحْبَابٍ لَنَا",
+      "second_half": "أَقْرِرْ بِنَظَرِ الْوَجْهِ مِنْكَ بِالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "دُيُونَنَا اقْضِ عَافِنَا مِنْ مُعْضِلِ الْأَسْقَامِ يَا",
+      "second_half": "شَافِي وَكُنْ لِي وَارْضَ عَنَّا وَالْإِمَامِ الشَّافِعِي"
+    },
+    {
+      "first_half": "يَا رَبِّ صَلِّ وَسَلِّمَنْ عَلَى النَّبِيِّ مُحَمَّدٍ",
+      "second_half": "وَآلِهِ وَالتَّابِعِينَ وَالْإِمَامِ الشَّافِعِي"
+    }
+  ]
+}
+      },
+      {
+        "id": 20,
+        "text": "തവസ്സുൽനാ ബിബിസ്മില്ലാഹ് ബൈത്ത്",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/thavassul_nabibismillah.pdf",
+       "search_keywords":["thavassulna bismillah baith", " bismillah baith"]
+      },
+      {
+        "id": 21,
+        "text": "തവസ്സുൽ ബൈത്ത് (എല്ലാ ഗുണങ്ങൾ നേടുവാൻ )",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/thavassul_baithu_ellagunaga.pdf",
+        "search_keywords":["thavassul baith", "ella gunaglum neduvan"]
+      },
+      {
+        "id": 22,
+        "text": "താജുൽ ഉലമ തവസ്സുൽ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/thajul_ulama_thavassul.pdf",
+         "search_keywords":["thajul ulama thavassul"]
+      },
+      {
+        "id": 23,
+        "text": "മറിയം ബീവി തവസ്സുൽ ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/mariyam_beevi_thavssul.pdf",
+        "search_keywords":["mariyam beevi thavassul baith", "thavassul batih"]
+      },
+      {
+        "id": 24,
+        "text": "ഖദീജ ബീവി തവസ്സുൽ ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/adhi_avval.pdf",
+        "search_keywords":["kadheeja beevi thavassul baith"]
+      },
+      {
+        "id": 25,
+        "text": "ഫാത്തിമ ബീവി തവസ്സുൽ ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/fathima_beevi_tahvassul.pdf",
+        "search_keywords":["fathima beevi thavassul baith"]
+      },
+      {
+        "id": 26,
+        "text": "ഉമർ (റ) തവസ്സുൽ",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/umar_thavassul.pdf",
+       "search_keywords":["umar thavassul"]
+      },
+      {
+        "id": 27,
+        "text": "ഉമർ ഖാസി തവസ്സുൽ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/umar_kasi_thavassul.pdf",
+        "search_keywords":["umar kasi thavassul", "kasi thavassul"]
+      },
+      {
+        "id": 28,
+        "text": "ചാപ്പനങ്ങാടി ബാപ്പു മുസ്‌ലിയാർ തവസ്സുൽ",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/chappnagadi_bappu_musliyar.pdf",
+        "search_keywords":["chappanagadi bappu musliyar thavassul", "bappu musliyar thavassul", "musliyar thavassul"]
+      },
+      {
+        "id": 29,
+        "text": "ഹംസ (റ) തവസ്സുൽ 1",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/homza_thavassul.pdf",
+        "search_keywords":["hamza thavassul"]
+      },
+      {
+        "id": 30,
+        "text": "ഹംസ (റ) തവസ്സുൽ 2",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/homza_thavassul_2.pdf",
+        "search_keywords":["hamza thavassul"]
+      }
+    ]
+      },
+      {
+        "id": 2,
+        "text": "ആദി അവ്വൽ",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/adhi_avval.pdf",
+        "search_keywords":["adi avval"]
+      },
+      {
+        "id": 3,
+        "text": "അഹ്മദുല്ലാഹ് വലി ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/alhamdulah_vali_baith.pdf",
+        "search_keywords":["alhamdulillah vali baith"]
+      },
+      {
+        "id": 4,
+        "text": "അഖ്സാം ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/aksam_baith.pdf",
+        "search_keywords":["aksam baith"]
+      },
+      {
+        "id": 5,
+        "text": "ആരംഭ പൂവായ( കണ്ടൂര്‍ ഉസ്താദ്)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/aramba_poovaya.pdf",
+        "search_keywords":["aramba poovaya"]
+      },
+      {
+        "id": 6,
+        "text": "അശ്റഖ ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/ashraq_baith.pdf",
+        "search_keywords":["ashraq baith"]
+      },
+      {
+        "id": 7,
+        "text": "അസ്സബുല്ലുല്‍ ബദ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/ashraq_baith.pdf",
+        "search_keywords":["assabullul badha"]
+      },
+      {
+        "id": 8,
+        "text": "ബദരിയ്യത്ത്(ബാപ്പ ഉസ്താദ്)",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/badriya_bappu.pdf",
+        "search_keywords":["badriyathu"]
+      },
+      {
+        "id": 9,
+        "text": "ബദരിയ്യ മന്ഖൂസ്സിയ്യ",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/badriya_manqoos.pdf",
+       "search_keywords":["badriya manqoosiya"]
+      },
+      {
+        "id": 10,
+        "text": "ബദരിയ്യത്ത് ശാലിയാത്തി",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/badru_shaliya.pdf",
+        "search_keywords":["badriyathu shaliyathu"]
+      },
+      {
+        "id": 11,
+        "text": "ബാനത് സുആദ് ബൈത്ത് ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/banathu_suuudh.pdf",
+        "search_keywords":["banath suadh baith", "suadh baith"]
+      },
+      {
+        "id": 12,
+        "text": "ബുർദ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/burdha.pdf",
+        "search_keywords":["burdha"]
+      },
+      {
+        "id": 13,
+        "text": "ഇലാഹി ലസ്തു ബൈത്ത് ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/ilahi_lasthu.pdf",
+         "search_keywords":["ilahi lasthu baith", " lasthu baith"]
+      },
+      {
+        "id": 14,
+        "text": "ജല്‍ജാലൂത്ത് ബൈത്ത് ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/jalalool_baythu.pdf",
+        "search_keywords":["jaljalooth baith"]
+      },
+      {
+        "id": 15,
+        "text": "ജീലാനി സലാം ബൈത്ത് ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/jeelani_salam_baithu.pdf",
+        "search_keywords":["jeelani salam baith", "salam baith"]
+      },
+      {
+        "id": 16,
+        "text": "നൈലുല്‍ മറാം ബി അസ്മ  ഇഹ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/naylul_maram.pdf",
+        "search_keywords":["nailul maram bi asma iha", "maram bi asma iha"]
+      },
+      {
+        "id": 17,
+        "text": "ഖസീദ അല്ലഫൽ അലിഫ്",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/kaseedha_allafal_alif.pdf",
+         "search_keywords":["kaseedha allafal alif", "qaseedha allafal alif", "allafal alif"]
+      },
+      {
+        "id": 18,
+        "text": "ഖസീദ അഖിദത്തുൽ അവ്വാം",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/kaseedha_akeedathu.pdf",
+        "search_keywords":["kaseedha akeedathul avvam", "qaseedha akeedathul avvam", "akeedathul avvam"]
+      },
+      {
+        "id": 19,
+        "text": "ഖസീദ ഫീ ഹുബ്ബി സയ്യിദിനാ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/kaseedha_fee_hubbi.pdf",
+         "search_keywords":["kaseeda fee hubi sayidhina", "fee hubi sayidhina"]
+      },
+      {
+        "id": 20,
+        "text": "ഖസീദ ഇസ്തിഗ്ഫാർ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/kaseedha_isthigfar.pdf",
+        "search_keywords":["kaseedha isthigfar", "isthigfar"]
+      },
+      {
+        "id": 21,
+        "text": "ഖസീദ കലാമുൽ ഖദീമുൽ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/kaseedha_kalamun_Kadheemun.pdf",
+         "search_keywords":["kaseedha kalamul kadheemul", "kalamul kadheemul"]
+      },
+      {
+        "id": 22,
+        "text": "ഖസീദ മുഹമ്മദിയ്യ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/kaseedha_muhammed.pdf",
+        "search_keywords":["kaseedha muhammediya", "muhammediya"]
+      },
+      {
+        "id": 23,
+        "text": "ഖസീദ മുനാജാത്",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/kaseedha_munjathu.pdf",
+         "search_keywords":["kaseedha munajath", "munajath"]
+      },
+      {
+        "id": 24,
+        "text": "ഖസീദ മുദരിയ്യ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/kaseehda_mulariya.pdf",
+         "search_keywords":["kaseedha mudhariya", "mudhariya"]
+      },
+      {
+        "id": 25,
+        "text": "ഖസീദ നഅമാനിയ്യ",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/kaseedh_nugmaniya.pdf",
+        "search_keywords":["kaseedha naamaniya", "naamaniya"]
+      },
+      {
+        "id": 26,
+        "text": "ഖസീദ സല്ലാ അലൈക",
+        "has_arrow": false,
+        "pdf_url": "@/src/pdf/kaseedha_swlla.pdf",
+        "search_keywords":["kaseedha swlla alaika", "swlla alaika"]
+      },
+      {
+        "id": 27,
+        "text": "ഖസീദ തഫക്കർത്തു",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/kaseedha_thafkkarthu.pdf",
+       "search_keywords":["kaseedha thafkarthu", "thafkarthu"]
+      },
+      {
+        "id": 28,
+        "text": "ഖസീദ വിത്‌രിയ്യ",
+        "has_arrow": false,
+          "pdf_url":"@/src/pdf/kaseedha_vithriya.pdf",
+          "search_keywords":["kaseedha vithriya", "vithriya"]
+      },
+      {
+        "id": 29,
+        "text": "സലാം ബൈത്ത്",
+        "has_arrow": false,
+       "pdf_url":"@/src/pdf/salam_baith.pdf",
+       "search_keywords":["salam baith"]
+      },
+      {
+        "id": 30,
+        "text": "ശബീഹുക ബദ്ർ ബൈത്ത്",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/shabeehuka_badru.pdf",
+         "search_keywords":["shabeehuka badru baith"]
+      },
+      {
+        "id": 31,
+        "text": "സുയൂഫ് നസ്ർ",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/suyoosuf_nasru.pdf",
+        "search_keywords":["yoosuf nasru", "nasru"]
+      },
+      {
+        "id": 32,
+        "text": "സ്വലാത്ത് ബൈത്ത്",
+        "has_arrow": false,
+        "pdf_url":"@/src/pdf/swalath_baith.pdf",
+        "search_keywords":["swalath baith"]
+      },
+      {
+        "id": 33,
+        "text": "ത്വലഅൽ ബദർ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/tholagal_badru.pdf",
+         "search_keywords":["tholagal badhru"]
+      },
+      {
+        "id": 34,
+        "text": "തഖ്മീസ് മുനാജാത്",
+        "has_arrow": false,
+             "pdf_url":"@/src/pdf/thakmeesu_munajath.pdf",
+             "search_keywords":["thakmees munjath"]
+      },
+      {
+        "id": 35,
+        "text": "തഖ്മീസ് നഅമാനിയ്യ",
+        "has_arrow": false,
+         "pdf_url":"@/src/pdf/thakmees_nugmaniya.pdf",
+         "search_keywords":["thakmees naamaniya"]
+      },
+      {
+        "id": 36,
+        "text": "ഉമർ ഖാളി ഖസീദ (സ്വല്ലൽ ഇലാഹു)",
+        "has_arrow": false,
+          "pdf_url":"@/src/pdf/umer_kali_kaseedha.pdf",
+          "search_keywords":["umer kali kaseedha"]
+      },
+      {
+        "id": 37,
+        "text": "യാ അക്റമ",
+        "has_arrow": false,
+          "pdf_url":"@/src/pdf/ya_akram_baith.pdf",
+          "search_keywords":["ya akrama"]
+
+      }
+    ]
+ 
+}

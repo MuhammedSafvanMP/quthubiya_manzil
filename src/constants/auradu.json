@@ -1,0 +1,264 @@
+{
+
+
+    "list_items": [
+      {
+        "id": 1,
+        "text": "ബദ്‌രീങ്ങൾ",
+        "has_arrow": true,
+
+        "search_keywords":["badreegal"],
+        "sub_list_items": [
+      {
+        "id": 1,
+        "text": "അസ്മാഉൽ ബദർ",
+        "has_arrow": false,
+           "pdf_url": "@/assets/pdf/asmaul_badru.pdf",
+    "search_keywords": ["asmaul badru"]
+      },
+      {
+        "id": 2,
+        "text": "ബദരിയ്യത്ത്(ബാപ്പ ഉസ്താദ്)",
+        "has_arrow": false,
+      "pdf_url": "@/assets/pdf/badriya_bappu.pdf",
+    "search_keywords":["badriyathu bappu", "bappu"]
+      },
+      {
+        "id": 3,
+        "text": "ബദരിയ്യത്ത് ഹംസിയ്യ",
+        "has_arrow": false,
+        "search_keywords":["badriyathu hamziya", "badriyathu hamsiya", "hamsiay"],
+         "pdf_url": "@/assets/pdf/badriya_hoza.pdf"
+      },
+      {
+        "id": 4,
+        "text": "ബദരിയ്യ മൻഖൂസ്സിയ്യ",
+        "has_arrow": false,
+        "search_keywords":["badriyathu manqoosiya", "manqoosiya"],
+       "pdf_url": "@/assets/pdf/badriya_manqoos.pdf"
+      },
+      {
+        "id": 5,
+        "text": "ബദർ മൗലിദ്(ചെറുത്)",
+        "has_arrow": false,
+       "pdf_url": "@/assets/pdf/badru_mulid_chruthu.pdf",
+    "search_keywords":["badr mavlid"]
+      },
+      {
+        "id": 6,
+        "text": "ബദർ മൗലിദ്(വലുത്)",
+        "has_arrow": false,
+    "pdf_url": "@/assets/pdf/badru_mulid_valuthu.pdf",
+    "search_keywords":["badr mavlid"]
+      },
+      {
+        "id": 7,
+        "text": "ബദരിയ്യത്ത് ശാലിയാത്തി",
+        "has_arrow": false,
+    "search_keywords":["badriyathu shaliyathi", "shaliyathi"],
+     "pdf_url": "@/assets/pdf/badru_shaliya.pdf"
+      },
+      {
+        "id": 8,
+        "text": "മഫ്റാത്തുൽ ബദരിയ്യ",
+        "has_arrow": false,
+    "search_keywords":["mafrathul badriya", "badriya"],
+     "pdf_url": "@/assets/pdf/mahrathul_badriya.pdf"
+      },
+   
+      {
+        "id": 10,
+        "text": "സുയൂഫ് നസ്‌ർ",
+        "has_arrow": false,
+    "search_keywords":["yoosuf nasru", "yusuf nasru", "nasru"],
+     "pdf_url": "@/assets/pdf/yusuf_nasru.pdf"
+      },
+      {
+        "id": 11,
+        "text": "ശുഹദാ ബദർ (MA ഉസ്താദ്)",
+        "has_arrow": false,
+    "search_keywords":["shuhada badru"],
+     "pdf_url": "@/assets/pdf/shuhad_badru.pdf"
+      },
+      {
+        "id": 12,
+        "text": "തവസ്സുൽ ഖൈറാത്ത് (എല്ലാ ഗുണങ്ങൾ നേടുവാൻ)",
+        "has_arrow": false,
+    
+    "search_keywords":["thavassul kairath"],
+     "pdf_url": "@/assets/pdf/thavassul_baithu.pdf"
+      },
+      {
+        "id": 13,
+        "text": "തരാജിലുൽ ഫുതൂഹ്",
+        "has_arrow": false,
+    "search_keywords":["thrajilul futhuh"],
+     "pdf_url": "@/assets/pdf/thagajul_fathhu.pdf"
+      }
+    ]
+      },
+      {
+        "id": 2,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത്",
+        "has_arrow": true,
+        "search_keywords":["dalalu bithu", "dhalalu bithu"],
+        "sub_list_items": [
+      {
+        "id": 1,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - തിങ്കൾ",
+        "has_arrow": false,
+        "search_keywords":["dhalalul kairathu", "dalalu kairathu", "thinkal"],
+
+     "pdf_url": "@/assets/pdf/monday.pdf"
+      },
+      {
+        "id": 2,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - ചൊവ്വ",
+        "has_arrow": false,
+        "search_keywords":["dalalu kairathu", "chova"],
+     "pdf_url": "@/assets/pdf/tusday.pdf"
+      },
+      {
+        "id": 3,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - ബുധൻ",
+        "search_keywords":["dalalu kairathu", "budhan"],
+        "has_arrow": false,
+     "pdf_url": "@/assets/pdf/wendsday.pdf"
+      },
+      {
+        "id": 4,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - വ്യാഴം",
+        "has_arrow": false,
+
+    "search_keywords":["dalalu kairathu", "vyayam", "vzhayam"],
+     "pdf_url": "@/assets/pdf/thursday.pdf"
+      },
+      {
+        "id": 5,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - വെള്ളി",
+        "has_arrow": false,
+    "search_keywords":["dalalu kairathu", "velli"],
+     "pdf_url": "@/assets/pdf/friday.pdf"
+      },
+      {
+        "id": 6,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - ശനി",
+        "has_arrow": false,
+
+    "search_keywords":["dalalu kairathu", "shani"],
+     "pdf_url": "@/assets/pdf/saturday.pdf"
+      },
+      {
+        "id": 7,
+        "text": "ദലാഇലുൽ ഖൈറാത്ത് - ഞായർ",
+        "has_arrow": false,
+
+    "search_keywords":["dalalu kairathu", "njayar"],
+     "pdf_url": "@/assets/pdf/sunday    .pdf"
+      }
+    ]
+      },
+     
+      {
+        "id": 3,
+        "text": "അസ്മാഉൽ ഹുസ്ന",
+        "has_arrow": false,
+        "search_keywords":["asmaul husn"],
+     "pdf_url": "@/assets/pdf/asmaul_husna.pdf"
+      },
+      {
+        "id": 4,
+        "text": "അസ്മാഉൽ നബി (സ്വ)",
+        "has_arrow": false,
+        "search_keywords":["asmaul nabi"],
+         "pdf_url": "@/assets/pdf/asmaul_nabi.pdf"
+      },
+  
+ 
+    
+      {
+        "id": 5,
+        "text": "ബഷാഇറുൽ ഖൈറാത്ത്",
+        "has_arrow": false,
+    "search_keywords":["bashirul kairahu"],
+     "pdf_url": "@/assets/pdf/bashairul_kairathi.pdf"
+      },
+      {
+        "id": 6,
+        "text": "ഹദ്ദാദ്",
+        "has_arrow": false,
+    "search_keywords":["hadhadhu"],
+     "pdf_url": "@/assets/pdf/hadhad.pdf"
+      },
+    
+      {
+        "id": 7,
+        "text": "ഹിസ്ബ് അൽ ബഹർ",
+        "has_arrow": false,
+    "search_keywords":["hisbu al bahru"],
+     "pdf_url": "@/assets/pdf/hisbu_al_bahru.pdf"
+      },
+      {
+        "id": 8,
+        "text": "ഹിസ്ബ് അൽ നസർ",
+        "has_arrow": false,
+    "search_keywords":["hisbu al nasru"],
+     "pdf_url": "@/assets/pdf/hisbu_al_nasru.pdf"
+      },
+  
+      {
+        "id": 9,
+        "text": "കൻസിൽ അർശ്",
+        "has_arrow": false,
+    "search_keywords":["kansil arsh"],
+     "pdf_url": "@/assets/pdf/kansil_arsh.pdf"
+      },
+   
+     
+      {
+        "id": 10,
+        "text": "നൂറുൽ ഈമാൻ",
+        "has_arrow": false,
+
+    "search_keywords":["noorul iman"],
+     "pdf_url": "@/assets/pdf/noorul_iman.pdf"
+      },
+      {
+        "id": 11,
+        "text": "സുയൂഫ് നസർ",
+        "has_arrow": false,
+    "search_keywords":["suyoofu nasru"],
+     "pdf_url": "@/assets/pdf/suyoof.pdf"
+      },
+  
+      {
+        "id": 12,
+        "text": "സുംറ",
+        "has_arrow": false,
+    "search_keywords":["sumra"],
+     "pdf_url": "@/assets/pdf/sumra.pdf"
+      },
+      {
+        "id": 13,
+        "text": "വിർദുല്ലത്വീഫ് (വലുത്)",
+        "has_arrow": false,
+    "search_keywords":["virdhulatheef"],
+     "pdf_url": "@/assets/pdf/virdulatheef_valuthu.pdf"
+      },
+      {
+        "id": 14,
+        "text": "വിർദുല്ലത്വീഫ് (ചെറുത്)",
+        "has_arrow": false,
+     "search_keywords":["virdhulatheef"],
+        "pdf_url": "@/assets/pdf/virdulatheef_cheruthu.pdf"
+      },
+      {
+        "id": 15,
+        "text": "വിർദ് അൽ നവവി",
+        "has_arrow": false,
+    "search_keywords":["virdhu al navavi"],
+     "pdf_url": "@/assets/pdf/vird_al_navavi.pdf"
+      }
+    ]
+  
+}

@@ -1,0 +1,313 @@
+{
+  "list_items": [
+    {
+      "id": 1,
+      "text": "ഖുത്ബിയ്യത്തുകൾ",
+"search_keywords":["kuthubiyathukal", "quthubiyathukal"],
+      "has_arrow": true,
+         "sub_list_items": [
+      {
+        "id": 1,
+        "text": "മടവൂർ ഖുതുബിയ്യത്ത്",
+        "pdf_url": "@/assets/pdf/madavoor_quthubiya.pdf"
+      },
+      {
+        "id": 2,
+        "text": "മുഹ്യുദ്ദീൻ (റ)ഖുതുബിയ്യത്ത്",
+        "pdf_url": "@/assets/pdf/muhyidheen_quthubiyathu.pdf"
+      }
+    ]
+    },
+    {
+      "id": 2,
+      "text": "മാലപ്പാട്ടുകൾ",
+      "has_arrow": true,
+      "search_keywords":["malappattukal", "pattukal"],
+       "sub_list_items": [
+      {
+        "id": 1,
+        "text": "മുഹിയദ്ദീൻ മാല (മലയാളം)",
+          "pdf_url": "@/assets/pdf/muhyidheen_mala.pdf"
+
+      },
+      {
+        "id": 2,
+        "text": "മുഹിയദ്ദീൻ മാല",
+          "pdf_url": "@/assets/pdf/muhyidheen_mala_arabic.pdf"
+      },
+      {
+        "id": 3,
+        "text": "രിഫാഈ മാല",
+          "pdf_url": "@/assets/pdf/rifaeel_mala.pdf"
+      },
+      {
+        "id": 4,
+        "text": "നഫീസത്ത് മാല",
+         "pdf_url": "@/assets/pdf/nafeesathu_mala.pdf"
+      },
+      {
+        "id": 5,
+        "text": "മമ്പുറം മാല",
+        "pdf_url": "@/assets/pdf/mamburam_mala.pdf"
+      }
+    ]
+    },
+    {
+      "id": 3,
+      "text": "റാത്തീബുകൾ",
+           "has_arrow": true,
+           "search_keywords":["ratheebukal"],
+       "sub_list_items": [
+      {
+        "id": 1,
+        "text": "ഹദ്ദാദ്",
+          "pdf_url": "@/assets/pdf/mamburam_mala.pdf"
+      },
+      {
+        "id": 2,
+        "text": "ജലാലിയ റാത്തീബ്",
+             "pdf_url": "@/assets/pdf/jalaliya_ratheeb.pdf"
+      },
+      {
+        "id": 3,
+        "text": "മുഹിയദ്ദീൻ റാത്തീബ് 1",
+        "pdf_url": "@/assets/pdf/muhydheen_ratheeb_1.pdf"
+      },
+      {
+        "id": 4,
+        "text": "മുഹിയദ്ദീൻ റാത്തീബ് 2",
+        "pdf_url": "@/assets/pdf/muhydheen_ratheeb_2.pdf"
+      },
+      {
+        "id": 5,
+        "text": "ശാദുലി റാത്തീബ്",
+         "pdf_url": "@/assets/pdf/shdhuli_ratheeb.pdf"
+        
+      },
+      {
+        "id": 6,
+        "text": "അസ്മാഉൽ ഹുസ്ന റാത്തീബ്",
+         "pdf_url": "@/assets/pdf/asmaul_husna_ratheeb.pdf"
+      }
+    ]
+    },
+    {
+      "id": 4,
+      "search_keywords":["ahul aba moulidh"],
+      "text": "അഹുൽ അബ്ബാ മൗലിദ്",
+      "pdf_url": "@/assets/pdf/ahul_aba_moulid.pdf"
+    },
+    {
+      "id": 5,
+      "search_keywords":["ajmeer kahja moulidh ", "ajmeer qaja moulidh"],
+      "text": "അജ്മീർ ഖാജ മൗലിദ്",
+       "pdf_url": "@/assets/pdf/ajmeer_qaja.pdf"
+    },
+    {
+      "id": 6,
+      "search_keywords":["badhar moulidh"],
+      "text": "ബദർ മൗലിദ്(ചെറുത്)",
+      "pdf_url": "@/assets/pdf/badru_moulidh_cheru.pdf"
+    },
+    {
+      "id": 7,
+      "search_keywords":["badhar moulidh"],
+      "text": "ബദർ മൗലിദ്(വലുത്)",
+    "pdf_url": "@/assets/pdf/badru_mulid_valuthu.pdf"
+    },
+    {
+      "id": 8,
+      "text": "CM വലിയുല്ലാഹി മൗലിദ്",
+      "search_keywords":["cm valiyulla molidh"],
+      "pdf_url": "@/assets/pdf/badru_mulid_valuthu.pdf"
+
+    },
+    {
+      "id": 9,
+      "search_keywords":["cm valiyulla molidh"],
+      "text": "CM വലിയുല്ലാഹി മൗലിദ് (CM Center)",
+      "pdf_url": "@/assets/pdf/cm_valiyullahi_moulidh_cm_center.pdf"
+    },
+    {
+      "id": 10,
+      "text": "ഏർവാടി മൗലിദ്",
+      "search_keywords":["ervadi moulidh"],
+     "pdf_url": "@/assets/pdf/ervadi_mouludh.pdf"
+    },
+    {
+      "id": 11,
+      "search_keywords":["muhammed kasim valiyyu"],
+      "text": "മുഹമ്മദ് ബാസിം വലിയ്യ് (കവരത്തി ദ്വീപ്) മൗലിദ്",
+        "pdf_url": "@/assets/pdf/muhammed_kasim_valiyuu.pdf"
+    },
+    {
+      "id": 12,
+      "text": "മമ്പുറം മൗലിദ്",
+      "search_keywords":["manburam moulidh"],
+        "pdf_url": "@/assets/pdf/mamburam_moulidh.pdf"
+    },
+    {
+      "id": 13,
+      "text": "മൻഖൂസ് മൗലിദ്",
+      "search_keywords":["manqoose moulidh", "mankoose moulidh"],
+      "pdf_url": "@/assets/pdf/manqoos.pdf"
+    },
+    {
+      "id": 14,
+      "text": "മാസിൻ(റ)മൗലിദ്",
+      "search_keywords":["masin moulidh"],
+      "pdf_url": "@/assets/pdf/masin_moulid.pdf"
+    },
+    {
+      "id": 15,
+      "search_keywords":["muhyidheen kutti musliyar"],
+      "text": "മുഹ്യദ്ദീൻ കുട്ടി മുസ്‌ലിയാർ (കിഴിശ്ശേരി) മൗലിദ്",
+      "pdf_url": "@/assets/pdf/muhyadheen_kutti_mus.pdf"
+    },
+    {
+      "id": 16,
+      "text": "മുഹിയദ്ദീൻ മൗലിദ്",
+      "search_keywords":["muhyidheen moulidh"],
+      "pdf_url": "@/assets/pdf/muhyidheen_mouludh.pdf"
+    },
+    {
+      "id": 17,
+      "text": "മുത്തുപ്പേട്ട മൗലിദ്",
+      "search_keywords":["muthupetta moulidh"],
+      "pdf_url": "@/assets/pdf/muthupetta_moulidh.pdf"
+    },
+    {
+      "id": 18,
+      "text": "നാഗൂർ മൗലിദ്",
+      "pdf_url": "@/assets/pdf/nagoor_moulidh.pdf",
+      "search_keywords":["nakoor moulidh", "naqoor moulidh"]
+    },
+    {
+      "id": 19,
+      "text": "നൂറുൽ ഉലമ മൗലിദ്",
+        "pdf_url": "@/assets/pdf/noorul_ulama.pdf",
+        "search_keywords":["noorul ulama moulidh"]
+    },
+    {
+      "id": 20,
+      "text": "OK ഉസ്താദ് മൗലിദ്",
+        "pdf_url": "@/assets/pdf/ok_usthad.pdf",
+        "search_keywords":["ok usthathu moulidh", "ok usdhadhu"]
+    },
+    {
+      "id": 21,
+      "text": "ഒമാനൂർ ശുഹദാ മൗലിദ്",
+       "pdf_url": "@/assets/pdf/omanoor_shuhadha.pdf",
+       "search_keywords":["omanoor shuhada moulidh"]
+    },
+    {
+      "id": 22,
+      "text": "രിഫാഈ മൗലിദ്",
+      "pdf_url": "@/assets/pdf/rifaee_moulidh.pdf",
+      "search_keywords":["rifaee moulidh"]
+    },
+    {
+      "id": 23,
+      "text": "മൗലിദ് സയ്യിദിൽ വുജൂദ്(എ. പി ഉസ്താദ്)",
+     "pdf_url": "@/assets/pdf/moulidh_sayidh_vujoodh.pdf",
+     "search_keywords":["moulidh sayidh vujoodh"]
+    },
+    {
+      "id": 24,
+      "text": "ശറഫുൽ അനാം മൗലിദ്",
+      "pdf_url": "@/assets/pdf/sharaful_anam.pdf",
+      "search_keywords":["sharaful anam moulidh"]
+    },
+ 
+    {
+      "id": 26,
+      "text": "താജുൽ ഉലമ മൗലിദ്",
+       "pdf_url": "@/assets/pdf/thajul_ulama.pdf",
+       "search_keywords":["thajul ulama moulidh"]
+    },
+    {
+      "id": 27,
+      "text": "EK ഉമ്മർ ഹാജി അൽ ബാദിരി മൗലിദ്",
+        "pdf_url": "@/assets/pdf/ek_ummer_haji.pdf",
+        "search_keywords":["ek ummer haji al badri moulidh"]
+    },
+    {
+      "id": 28,
+      "text": "കൊന്നാര സാദാത്തിങ്ങൾ മൗലിദ്",
+           "pdf_url": "@/assets/pdf/konnara.pdf",
+           "search_keywords":["konnara sadathigal moulidh"]
+    },
+    {
+      "id": 29,
+      "text": "സുലൈമാൻ നബി മൗലിദ്",
+       "pdf_url": "@/assets/pdf/sulaiman_nabi.pdf",
+       "search_keywords":["sulaiman nabi moulidh"]
+    },
+    {
+      "id": 30,
+      "text": "ഫാത്തിമ ബീവി മൗലിദ്",
+     "pdf_url": "@/assets/pdf/fahtima_beevi.pdf",
+     "search_keywords":["fahima beevi moulidh"]
+    },
+    {
+      "id": 31,
+      "text": "ആയിഷ ബീവി ബൈത്ത്",
+      "pdf_url": "@/assets/pdf/aisha_beevi.pdf",
+      "search_keywords":["ayisha beevi bith"]
+    },
+    {
+      "id": 32,
+      "text": "ആമിന ബീവി ബൈത്ത്",
+      "pdf_url": "@/assets/pdf/amina_beevi.pdf",
+      "search_keywords":["amina beevi baith"]
+    },
+    {
+      "id": 33,
+      "text": "ഖദീജ ബീവി മൗലിദ്",
+          "pdf_url": "@/assets/pdf/kadheeja_beevi.pdf",
+          "search_keywords":["khadheeja beevi moulidh"]
+    },
+    {
+      "id": 34,
+      "text": "ഖദീജ ബീവി ഖുർദ",
+         "pdf_url": "@/assets/pdf/kadheeja_beevi_burdha.pdf",
+         "search_keywords":["khadheeja beevi burdha"]
+    },
+    {
+      "id": 35,
+      "text": "മൻഖൂസ് മൗലിദുൽ ഹുസ്നൈന്",
+         "pdf_url": "@/assets/pdf/manqoose_moulidh_husnain.pdf",
+         "search_keywords":["manqoose moulidh husnain"]
+    },
+    {
+      "id": 36,
+      "text": "ഹുസ്നൈന് ബൈത്തുകൾ",
+      "pdf_url": "@/assets/pdf/husain_baith.pdf",
+      "search_keywords":["husnain baithukal"]
+    },
+    {
+      "id": 37,
+      "text": "മൗലിദുൽ ഹുസ്നൈന് സലാം ബൈത്ത്",
+      "pdf_url": "@/assets/pdf/moulidh_husnain_salam.pdf",
+      "search_keywords":["moulidh husnain salam baith"]
+    },
+    {
+      "id": 38,
+      "text": "മലപ്പുറം ശുഹദാ മൗലിദ്",
+        "pdf_url": "@/assets/pdf/malappuram_shuhada.pdf",
+        "search_keywords":["malappuram shuhadha moulidh"]
+    },
+    {
+      "id": 39,
+      "text": "മുട്ടിച്ചിറ ശുഹദാ മൗലിദ്",
+       "pdf_url": "@/assets/pdf/muttichira_shuhada.pdf",
+       "search_keywords":["muttichira shuhada moulid"]
+    },
+    {
+      "id": 40,
+      "text": "മിഅറാജ് മൗലിദ്",
+      "search_keywords":["migraju moulid"],
+      "pdf_url": "@/assets/pdf/miraj_moulid.pdf"
+    }
+  ]
+}

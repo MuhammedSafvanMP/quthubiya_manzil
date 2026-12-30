@@ -12,9 +12,10 @@ export const menuIcons: Record<string, any> = {
   islam: require("../../assets/images/icons/islam.png"),
   calendar: require("../../assets/images/icons/calendar.png"),
   nombu: require("../../assets/images/icons/nombu.png"),
-  // hajju: require("../../assets/images/icons/kaaba.png"),
+  hajju: require("../../assets/images/icons/kaaba.png"),
   swalath: require("../../assets/images/icons/swalath.png"),
   badru: require("../../assets/images/icons/badru.png"),
+  dikar: require("../../assets/images/icons/dikar.png"),
 };
 
 export const menu = [
@@ -32,6 +33,10 @@ export const menu = [
   { id: 12, icon: "iman", label: "Iman karyam" },
   { id: 13, icon: "islam", label: "Islam karyam" },
   { id: 14, icon: "nombu", label: "Nombu" },
-  // { id: 15, icon: "hajju", label: "Hajju & Umra" },
+  { id: 16, icon: "hajju", label: "Hajju & Umra" },
   { id: 15, icon: "swalath", label: "Swalath" },
+  { id: 17, icon: "dikar", label: "Dhikru" },
+  { id: 18, icon: "swalath", label: "Aurad" },
+  { id: 19, icon: "swalath", label: "Moulidh" },
+  { id: 20, icon: "swalath", label: "Qaseedha" },
 ];

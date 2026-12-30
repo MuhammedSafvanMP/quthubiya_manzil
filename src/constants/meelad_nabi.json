@@ -5,6 +5,7 @@
         "id": 1,
         "name": "Ashrakal Baith",
         "arabicName": "أَشْرَقَ  البيت",
+        "search_keywords": ["ashrakal baith", "ashraqal baith", "ashraqal baith lyrics", "ashrakal baith lyrics", "ashraqal baith song", "ashrakal baith song", "asraqal baith"],
         "baith": [
           {
             "line_1": "يَا نَبِي سَلَامٌ عَلَيْكُمْ",
@@ -159,6 +160,7 @@
         "name": "Manqoos Moulid",
         "arabicName": "منقوص مولد",
         "subtext": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+        "search_keywords": ["manqoos moulid", "manqous moulid", "manqoos moulid lyrics", "manqous moulid lyrics", "manqoos moulid song", "manqous moulid song"],
 
         "content": [
           {
@@ -635,6 +637,7 @@
         "arabicName": "أَادِي أَوَّل بَيْتٍ",
         "subtext_1": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
         "subtext_2": "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ",
+        "search_keywords":["aadi awwal baith","aadi awwal","aadi","awwal baith","awwal"],
         "baith": [
           {
             "line_1": "الصلاة والسلام عليك يا رسول الله ﷺ...",
@@ -726,6 +729,7 @@
         "id": 4,
         "name": "Qasida Mudariyya",
         "arabicName": "القصيدة المضرية",
+        "search_keywords":["qasida mudariyya","qasida","mudariyya"],
         "baith": [
           {
             "line_1": "يَا رَبِّ صَلِّ عَلَى الْمُخْتَارِ مِنْ مُضَرٍ",
@@ -914,6 +918,7 @@
         "id": 5,
         "name": "Tala al-Badru Alayna",
         "arabicName": "طلع البدر علينا",
+        "search_keywords":["tala al-badru alayna","tala al-badru","tala","al-badru alayna","al-badru", "thla al-badru alayna"],
         "baith": [
           {
             "line_1": "طَلَعَ الْبَدْرُ عَلَيْنَا",
@@ -1021,6 +1026,7 @@
         "id": 6,
         "name": "Ya Akram Baith",
         "arabicName": "يَا أَكْرَمَ بَيْتٍ",
+        "search_keywords":["ya akram baith","ya akram","ya","akram baith","akram"],
         "baith": [
           {
             "line_1": "مَوْلَاىَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا",
@@ -1090,6 +1096,7 @@
         "arabicName": "التَّوَسُّلُ بَيْتٌ",
         "subtext_1": "لَا إِلٰهَ إِلَّا اللهُ لَا إِلٰهَ إِلَّا اللهُ",
         "subtext_2": "لَا إِلٰهَ إِلَّا اللهُ مُحَمَّدٌ رَسُولُ اللهِ",
+        "search_keywords":["tawassul baith","tawassul","baith", "thawassul"],
         "baith": [
           {
             "line_1": "എല്ലാ ഗുണങ്ങൾ നേടുവാൻ",
@@ -1170,6 +1177,7 @@
         "id": 8,
         "name": "Burda",
         "arabicName": "بُرْدَة",
+        "search_keywords":["burda","burdah","burdah poem","burda poem"],
         "baith": [
           {
             "line_1": "مَوْلَايَ صَلِّ وَسَلِّمْ دَائِمًا أَبَدًا",

@@ -25,24 +25,32 @@ const SettingsScreen = ({ navigation }: any) => {
   };
 
   const settingsItems = [
+     {
+  id: 1,
+  title: "My Saved Dhikr",
+  subtitle: "View and manage your Zikr counters",
+  icon: "book-outline",
+  color: "#8B5CF6",
+  onPress: () => router.push("/screen/counter/savedDhikr"),
+},
     {
-      id: 1,
+      id: 2,
       title: "About",
       subtitle: "Learn more about Quthubiy Manzil",
       icon: "information-circle-outline",
       color: "#4A90E2",
-      onPress: () => router.push("../components/screen/about/about"),
+      onPress: () => router.push("/screen/about/about"),
     },
     {
-      id: 2,
+      id: 3,
       title: "Privacy Policy",
       subtitle: "Read our complete privacy policy",
       icon: "shield-checkmark-outline",
       color: "#34C759",
-      onPress: () => router.push("../components/screen/privacy/privacy"),
+      onPress: () => router.push("/screen/privacy/privacy"),
     },
     {
-      id: 3,
+      id: 4,
       title: "Share App",
       subtitle: "Share Quthubiy Manzil with friends",
       icon: "share-social-outline",

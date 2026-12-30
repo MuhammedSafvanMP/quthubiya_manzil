@@ -11,6 +11,8 @@ type DrawerContextType = {
   setDropDownShow: (open: boolean) => void;
   setSelectedReciter: any;
   selectedReciter: any;
+    openSheetFrorm: any;
+        sheetRefCountForm: any;
 };
 
 export const DrawerContext = createContext<DrawerContextType | undefined>(
@@ -24,9 +26,15 @@ export function DrawerProvider({ children }: { children: React.ReactNode }) {
   const [selectedReciter, setSelectedReciter] = useState<Reciter>(RECITERS[0]);
 
   const sheetRef = useRef<BottomSheet>(null);
+    const sheetRefCountForm = useRef<BottomSheet>(null);
 
   const openSheet = () => {
     sheetRef.current?.snapToIndex(0);
+  };
+
+
+  const openSheetFrorm = () => {
+    sheetRefCountForm.current?.snapToIndex(0);
   };
 
   return (
@@ -40,6 +48,8 @@ export function DrawerProvider({ children }: { children: React.ReactNode }) {
         setDropDownShow,
         selectedReciter,
         setSelectedReciter,
+        openSheetFrorm,
+        sheetRefCountForm
       }}
     >
       {children}

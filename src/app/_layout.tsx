@@ -1,6 +1,9 @@
 import * as Notifications from "expo-notifications";
-import { Stack } from "expo-router";
+import { SplashScreen, Stack } from "expo-router";
 import { DrawerProvider } from "../lib/context/global";
+import { useEffect, useState } from "react";
+import CustomSplashScreen from "@/components/common/splashScreen";
+import { initDhikrDatabase } from "@/database/dhikrDatabase";
 
 export default function RootLayout() {
   Notifications.setNotificationHandler({
@@ -12,9 +15,26 @@ export default function RootLayout() {
     }),
   });
 
+    const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    initDhikrDatabase();
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 2000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    if (!isLoading) {
+      SplashScreen.hideAsync();
+    }
+  }, [isLoading]);
+
   return (
     <DrawerProvider>
-      <Stack screenOptions={{ headerShown: false }} />
+      {isLoading ? <CustomSplashScreen /> : <Stack screenOptions={{ headerShown: false }} />}
     </DrawerProvider>
   );
 }

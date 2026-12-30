@@ -9,10 +9,11 @@
         "englishName": "Al-Faatiha",
         "englishNameTranslation": "The Opening",
         "revelationType": "Meccan",
+        "search_keywords": ["al fatihah", "al fatihah surah", "surah al fatihah", "fathiha", "fatiha", "surah fathiha", "surah al fatiha"], 
         "ayahs": [
           {
             "number": 1,
-            "text": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+            "text": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
             "numberInSurah": 1,
             "juz": 1,
             "manzil": 1,
@@ -95,6 +96,7 @@
         "englishName": "Al-Baqara",
         "englishNameTranslation": "The Cow",
         "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
+        "search_keywords": ["al baqarah", "al baqarah surah", "surah al baqarah", "baqarah", "baqara", "surah baqarah", "surah al baqarah", "bakarah", "surah bakarah", "surah al bakarah", "al bakara", "surah al bakara", "bakara", "surah bakara"],
         "revelationType": "Medinan",
         "ayahs": [
           {
@@ -3251,6 +3253,7 @@
         "englishName": "Aal-i-Imraan",
         "englishNameTranslation": "The Family of Imraan",
         "revelationType": "Medinan",
+        "search_keywords":["ali imraan", "imraan", "imran", "surah imran", "surah imraan", "surah al imran", "surah al imraan"],
         "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -5461,6 +5464,11 @@
         "englishName": "An-Nisaa",
         "englishNameTranslation": "The Women",
         "revelationType": "Medinan",
+        "search_keywords": [
+          "nisaa",
+          "women",
+          "surah nisaa"
+        ],
         "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -7407,6 +7415,13 @@
         "englishName": "Al-Maaida",
         "englishNameTranslation": "The Table",
         "revelationType": "Medinan",
+        "search_keywords": [
+          "Al-Maaida",
+          "The Table",
+         "Maaida",
+         "surah maida",
+         "surah maaida"
+        ],
         "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -8736,6 +8751,14 @@
         "name": "سُورَةُ الأَنۡعَامِ",
         "englishName": "Al-An'aam",
         "englishNameTranslation": "The Cattle",
+        "search_keywords": [
+          "Al-An'aam",
+          "The Cattle",
+          "An'aam",
+          "surah an aam",
+          "surah al an aam",
+          "surah al an'aam"
+        ],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "revelationType": "Meccan",
         "ayahs": [
@@ -10561,6 +10584,16 @@
         "name": "سُورَةُ الأَعۡرَافِ",
         "englishName": "Al-A'raaf",
         "englishNameTranslation": "The Heights",
+        "search_keywords": [
+          "al araf",
+          "the heights",
+          "a'raaf",
+          "a'raf",
+          "surah a raaf",
+          "surah a'raaf",
+          "surah araf",
+          "surah al araf"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -12841,6 +12874,14 @@
         "name": "سُورَةُ الأَنفَالِ",
         "englishName": "Al-Anfaal",
         "englishNameTranslation": "The Spoils of War",
+        "search_keywords": [
+          "Al-An'fal",
+         "An'fal",
+          "Al-Anfal",
+          "Al Anfal",
+          "surah anfal",
+          "surah al anfal"
+        ],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -13677,6 +13718,14 @@
         "englishName": "At-Tawba",
         "englishNameTranslation": "The Repentance",
         "revelationType": "Medinan",
+        "search_keywords": [
+          "surahtawba",
+          "at-tawba",
+          "tawba",
+          "thawba",
+          "surah tawba"
+
+        ],
         
         "ayahs": [
           {
@@ -15106,6 +15155,11 @@
         "englishName": "Yunus",
         "englishNameTranslation": "Jonas",
         "revelationType": "Meccan",
+        "search_keywords": [
+          "surah yunus",
+          "Yunus"
+        
+        ],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -16314,6 +16368,13 @@
         "name": "سُورَةُ هُودٍ",
         "englishName": "Hud",
         "englishNameTranslation": "Hud",
+        "search_keywords": [
+          "Hud",
+          "Hod",
+          "Hood",
+          "surah hud",
+          "surah hood"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -17677,6 +17738,9 @@
         "name": "سُورَةُ يُوسُفَ",
         "englishName": "Yusuf",
         "englishNameTranslation": "Joseph",
+        "search_keywords": [
+          "yusuf", "surah yusuf"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -18908,6 +18972,7 @@
         "name": "سُورَةُ الرَّعۡدِ",
         "englishName": "Ar-Ra'd",
         "englishNameTranslation": "The Thunder",
+        "search_keywords": ["ra-adh", "ra adh", "surah ra-adh", "surah ra adh", "ar ra'd", "ar ra ad", "ar raadh"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -19394,6 +19459,7 @@
         "number": 14,
         "name": "سُورَةُ إِبۡرَاهِيمَ",
         "englishName": "Ibrahim",
+        "search_keywords":["ibraheem", "ebraheem", "abraheem", "surah irbraheem", "surah ibraheem", "surah ebraheem", "surah abraheem"],
         "englishNameTranslation": "Abraham",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -19976,6 +20042,7 @@
         "number": 15,
         "name": "سُورَةُ الحِجۡرِ",
         "englishName": "Al-Hijr",
+        "search_keywords": ["hijru", "hijr", "surah hijru", "surah hijr", "hijr surah", "hijru surah"],
         "englishNameTranslation": "The Rock",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -21076,6 +21143,7 @@
         "name": "سُورَةُ النَّحۡلِ",
         "englishName": "An-Nahl",
         "englishNameTranslation": "The Bee",
+        "search_keywords": ["nahlu", "surah nahl"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -22497,6 +22565,11 @@
         "number": 17,
         "name": "سُورَةُ الإِسۡرَاءِ",
         "englishName": "Al-Israa",
+        "search_keywords": [
+          "isra",
+         "surah isra",
+          "al-israa"
+        ],
         "englishNameTranslation": "The Night Journey",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -23733,6 +23806,7 @@
         "name": "سُورَةُ الكَهۡفِ",
         "englishName": "Al-Kahf",
         "englishNameTranslation": "The Cave",
+        "search_keywords":["al kahf", "kahf", "surah kahf"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -24953,6 +25027,11 @@
         "name": "سُورَةُ مَرۡيَمَ",
         "englishName": "Maryam",
         "englishNameTranslation": "Mary",
+        "search_keywords": [
+          "Maryam",
+          "surah maryam"
+       
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -26045,6 +26124,7 @@
         "name": "سُورَةُ طه",
         "englishName": "Taa-Haa",
         "englishNameTranslation": "Taa-Haa",
+        "search_keywords":["surah thaah", "surah thah", "thaah", "thah"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -27540,6 +27620,11 @@
         "name": "سُورَةُ الأَنبِيَاءِ",
         "englishName": "Al-Anbiyaa",
         "englishNameTranslation": "The Prophets",
+        "search_keywords": [
+          "al-anbiyaa",
+         "surah anbiyaa",
+         "anbiyaa"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -28782,6 +28867,12 @@
         "name": "سُورَةُ الحَجِّ",
         "englishName": "Al-Hajj",
         "englishNameTranslation": "The Pilgrimage",
+        "search_keywords": [
+          "Al-Hajj",
+          "Hajj",
+         "surah Al-Hajj",
+         "surah Hajj"
+        ],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -29658,6 +29749,12 @@
         "name": "سُورَةُ المُؤۡمِنُونَ",
         "englishName": "Al-Muminoon",
         "englishNameTranslation": "The Believers",
+        "search_keywords": [
+          "Al-Muminoon",
+         "surah al-muminoon",
+         "al muminoona"
+
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -30966,6 +31063,13 @@
         "name": "سُورَةُ النُّورِ",
         "englishName": "An-Noor",
         "englishNameTranslation": "The Light",
+        "search_keywords": [
+          "noor",
+          
+          "an-noor",
+          "surah an-noor",
+          "surah noor"
+        ],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -31679,6 +31783,11 @@
         "number": 25,
         "name": "سُورَةُ الفُرۡقَانِ",
         "englishName": "Al-Furqaan",
+        "search_keywords": [
+          "furqan",
+          "surah furqan"
+        
+        ],
         "englishNameTranslation": "The Criterion",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -32540,6 +32649,10 @@
         "number": 26,
         "name": "سُورَةُ الشُّعَرَاءِ",
         "englishName": "Ash-Shu'araa",
+        "search_keywords": [
+          "ash-shu'araa",
+          "surah ash-shu'araa"
+        ],
         "englishNameTranslation": "The Poets",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -35048,6 +35161,10 @@
         "name": "سُورَةُ النَّمۡلِ",
         "englishName": "An-Naml",
         "englishNameTranslation": "The Ant",
+        "search_keywords": [
+          "surah an-naml",
+          "naml"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -36084,6 +36201,13 @@
         "number": 28,
         "name": "سُورَةُ القَصَصِ",
         "englishName": "Al-Qasas",
+        "search_keywords": [
+          "Al-Qasas",
+         "surah al-qasas",
+         "surah al qasas",
+         "surah qasas",
+         "qasas"
+        ],
         "englishNameTranslation": "The Stories",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -37063,6 +37187,13 @@
         "name": "سُورَةُ العَنكَبُوتِ",
         "englishName": "Al-Ankaboot",
         "englishNameTranslation": "The Spider",
+        "search_keywords": [
+          "Al-Ankaboot",
+         "surah al-ankaboot",
+         "surah ankaboot",
+         "surah al ankaboot",
+          "ankaboot"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -37832,6 +37963,12 @@
         "name": "سُورَةُ الرُّومِ",
         "englishName": "Ar-Room",
         "englishNameTranslation": "The Romans",
+        "search_keywords": [
+          "surah ar-room",
+          "surah ar room",
+          "surah room",
+          "room"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -38502,6 +38639,10 @@
         "name": "سُورَةُ لُقۡمَانَ",
         "englishName": "Luqman",
         "englishNameTranslation": "Luqman",
+        "search_keywords": [
+          "luqman",
+          "surah luqman"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -38885,6 +39026,10 @@
         "number": 32,
         "name": "سُورَةُ السَّجۡدَةِ",
         "englishName": "As-Sajda",
+        "search_keywords": [
+          "as-sajda",
+          "surah as-sajda"
+        ],
         "englishNameTranslation": "The Prostration",
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -39230,6 +39375,11 @@
         "name": "سُورَةُ الأَحۡزَابِ",
         "englishName": "Al-Ahzaab",
         "englishNameTranslation": "The Clans",
+        "search_keywords": [
+          "al-ahzaab",
+          "surah al-ahzaab",
+          "ahzaab"
+        ],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -40043,6 +40193,12 @@
         "name": "سُورَةُ سَبَإٍ",
         "englishName": "Saba",
         "englishNameTranslation": "Sheba",
+        "search_keywords": [
+          "saba",
+          "sheba",
+          "surah saba",
+          "surah sheba"
+        ],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -40647,6 +40803,7 @@
         "name": "سُورَةُ فَاطِرٍ",
         "englishName": "Faatir",
         "englishNameTranslation": "The Originator",
+        "search_keywords":["surah fathir", "fathir", "faatir", "fatir"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -41152,6 +41309,7 @@
         "name": "سُورَةُ يسٓ",
         "englishName": "Yaseen",
         "englishNameTranslation": "Yaseen",
+        "search_keywords": ["surah yaseen", "yaseen"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -42075,6 +42233,7 @@
         "name": "سُورَةُ الصَّافَّاتِ",
         "englishName": "As-Saaffaat",
         "englishNameTranslation": "Those drawn up in Ranks",
+        "search_keywords":["surah As-Saaffaat", "As-Saaffaat", "Saaffaat", "Saffaat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -44087,6 +44246,7 @@
         "name": "سُورَةُ صٓ",
         "englishName": "Saad",
         "englishNameTranslation": "The letter Saad",
+        "search_keywords":["surah saad", "saad", "sad"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -45069,6 +45229,7 @@
         "name": "سُورَةُ الزُّمَرِ",
         "englishName": "Az-Zumar",
         "englishNameTranslation": "The Groups",
+        "search_keywords":["surah Az-Zumar", "Az-Zumar", "Zumar"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -45904,6 +46065,7 @@
         "name": "سُورَةُ غَافِرٍ",
         "englishName": "Ghafir",
         "englishNameTranslation": "The Forgiver",
+        "search_keywords":["surah Ghafir", "Ghafir"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -46849,6 +47011,7 @@
         "name": "سُورَةُ فُصِّلَتۡ",
         "englishName": "Fussilat",
         "englishNameTranslation": "Explained in detail",
+        "search_keywords":["surah Fussilat", "Fussilat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -47458,6 +47621,7 @@
         "englishName": "Ash-Shura",
         "englishNameTranslation": "Consultation",
         "revelationType": "Meccan",
+        "search_keywords":["surah Ash-Shura", "Ash-Shura", "Shura"],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -48050,6 +48214,7 @@
         "name": "سُورَةُ الزُّخۡرُفِ",
         "englishName": "Az-Zukhruf",
         "englishNameTranslation": "Ornaments of gold",
+        "search_keywords":["surah Az-Zukhruf", "Az-Zukhruf", "Zukhruf"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -49039,6 +49204,7 @@
         "name": "سُورَةُ الدُّخَانِ",
         "englishName": "Ad-Dukhaan",
         "englishNameTranslation": "The Smoke",
+        "search_keywords":["surah Ad-Dukhaan", "Ad-Dukhaan", "Dukhaan"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -49698,6 +49864,7 @@
         "name": "سُورَةُ الجَاثِيَةِ",
         "englishName": "Al-Jaathiya",
         "englishNameTranslation": "Crouching",
+        "search_keywords":["surah Al-Jaathiya", "Al-Jaathiya", "Jaathiya"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -50115,6 +50282,7 @@
         "name": "سُورَةُ الأَحۡقَافِ",
         "englishName": "Al-Ahqaf",
         "englishNameTranslation": "The Dunes",
+        "search_keywords":["surah Al-Ahqaf", "Al-Ahqaf", "Ahqaf"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -50510,6 +50678,7 @@
         "name": "سُورَةُ مُحَمَّدٍ",
         "englishName": "Muhammad",
         "englishNameTranslation": "Muhammad",
+        "search_keywords":["surah Muhammad", "Muhammad", "Mohammad"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -50938,6 +51107,7 @@
         "name": "سُورَةُ الفَتۡحِ",
         "englishName": "Al-Fath",
         "englishNameTranslation": "The Victory",
+        "search_keywords":["surah Al-Fath", "Al-Fath", "Fath", "surah Fath"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -51267,6 +51437,7 @@
         "name": "سُورَةُ الحُجُرَاتِ",
         "englishName": "Al-Hujuraat",
         "englishNameTranslation": "The Inner Apartments",
+        "search_keywords":["surah Al-Hujuraat", "surah Hujuraat", "Hujuraat", "Al-Hujuraat"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -51475,6 +51646,7 @@
         "name": "سُورَةُ قٓ",
         "englishName": "Qaaf",
         "englishNameTranslation": "The letter Qaaf",
+        "search_keywords":["surah qaaf", "kaaf", "qaaf", "surah kaaf"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -51980,6 +52152,7 @@
         "name": "سُورَةُ الذَّارِيَاتِ",
         "englishName": "Adh-Dhaariyat",
         "englishNameTranslation": "The Winnowing Winds",
+        "search_keywords":["surah Adh-Dhaariyat", "surah Dhaariyat", "Adh-Dhaariyat", "Dhaariyat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -52650,6 +52823,7 @@
         "name": "سُورَةُ الطُّورِ",
         "englishName": "At-Tur",
         "englishNameTranslation": "The Mount",
+        "search_keywords":["surah at-tur", "surah thur", "thur", "at-tur", "tur"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -53199,6 +53373,7 @@
         "name": "سُورَةُ النَّجۡمِ",
         "englishName": "An-Najm",
         "englishNameTranslation": "The Star",
+        "search_keywords": ["surah an-najm", "an-najm", "najm"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -53895,6 +54070,7 @@
         "name": "سُورَةُ القَمَرِ",
         "englishName": "Al-Qamar",
         "englishNameTranslation": "The Moon",
+        "search_keywords":["surah Al-Qamar", "Al-Qamar", "surah Qamar", "Qamar"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -54510,6 +54686,7 @@
         "name": "سُورَةُ الرَّحۡمَٰن",
         "englishName": "Ar-Rahmaan",
         "englishNameTranslation": "The Beneficent",
+        "search_keywords":["surah Ar-Rahmaan", "Ar-Rahmaan", "Rahmaan", "surah Rahmaan"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -55378,6 +55555,7 @@
         "name": "سُورَةُ الوَاقِعَةِ",
         "englishName": "Al-Waaqia",
         "englishNameTranslation": "The Inevitable",
+        "search_keywords":["surah Al-Waaqia", "Al-Waaqia", "surah Waaqia", "Waaqia"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -56445,6 +56623,7 @@
         "englishName": "Al-Hadid",
         "englishNameTranslation": "The Iron",
         "revelationType": "Medinan",
+        "search_keywords":["surah Al-Hadid", "Al-Hadid", "Hadid", "surah Hadid"],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -56773,6 +56952,7 @@
         "name": "سُورَةُ المُجَادلَةِ",
         "englishName": "Al-Mujaadila",
         "englishNameTranslation": "The Pleading Woman",
+        "search_keywords":["surah Al-Mujaadila", "surah Mujaadila", "Al-Mujaadila", "Mujaadila"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57025,6 +57205,7 @@
         "name": "سُورَةُ الحَشۡرِ",
         "englishName": "Al-Hashr",
         "englishNameTranslation": "The Exile",
+        "search_keywords":["surah Al-Hashr", "Al-Hashr", "Hashr", "surah Hashr"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57299,6 +57480,7 @@
         "name": "سُورَةُ المُمۡتَحنَةِ",
         "englishName": "Al-Mumtahana",
         "englishNameTranslation": "She that is to be examined",
+        "search_keywords":["surah Al-Mumtahana", "Al-Mumtahana", "Mumtahana", "surah Mumtahana"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57452,6 +57634,7 @@
         "name": "سُورَةُ الصَّفِّ",
         "englishName": "As-Saff",
         "englishNameTranslation": "The Ranks",
+        "search_keywords":["surah As-Saff", "surah Saff", "As-Saff", "Saff"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57616,6 +57799,7 @@
         "name": "سُورَةُ الجُمُعَةِ",
         "englishName": "Al-Jumu'a",
         "englishNameTranslation": "Friday",
+        "search_keywords":["surah Al-Jumu'a", "Al-Jumu'a", "Jumu'a", "surah Jumu'a"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57747,6 +57931,7 @@
         "name": "سُورَةُ المُنَافِقُونَ",
         "englishName": "Al-Munaafiqoon",
         "englishNameTranslation": "The Hypocrites",
+        "search_keywords":["surah Al-Munaafiqoon", "surah Munaafiqoon", "Al-Munaafiqoon", "Munaafiqoon"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -57878,6 +58063,7 @@
         "name": "سُورَةُ التَّغَابُنِ",
         "englishName": "At-Taghaabun",
         "englishNameTranslation": "Mutual Disillusion",
+        "search_keywords":["surah At-Taghaabun", "surah Taghaabun", "At-Taghaabun", "Taghaabun"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -58085,6 +58271,7 @@
         "number": 65,
         "name": "سُورَةُ الطَّلَاقِ",
         "englishName": "At-Talaaq",
+        "search_keywords":["surah At-Talaaq", "surah Talaaq", "At-Talaaq", "Talaaq"],
         "englishNameTranslation": "Divorce",
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
@@ -58228,6 +58415,7 @@
         "name": "سُورَةُ التَّحۡرِيمِ",
         "englishName": "At-Tahrim",
         "englishNameTranslation": "The Prohibition",
+        "search_keywords":["surah At-Tahrim", "surah Tahrim", "At-Tahrim", "Tahrim"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -58370,6 +58558,7 @@
         "name": "سُورَةُ المُلۡكِ",
         "englishName": "Al-Mulk",
         "englishNameTranslation": "The Sovereignty",
+        "search_keywords":["surah Al-Mulk", "surah Mulk", "Al-Mulk", "Mulk"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -58710,6 +58899,7 @@
         "name": "سُورَةُ القَلَمِ",
         "englishName": "Al-Qalam",
         "englishNameTranslation": "The Pen",
+        "search_keywords":["surah Al-Qalam", "surah Qalam", "Al-Qalam", "Qalam"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -59292,6 +59482,7 @@
         "name": "سُورَةُ الحَاقَّةِ",
         "englishName": "Al-Haaqqa",
         "englishNameTranslation": "The Reality",
+        "search_keywords":["surah Al-Haaqqa", "surah Haaqqa", "Al-Haaqqa", "Haaqqa"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -59874,6 +60065,7 @@
         "name": "سُورَةُ المَعَارِجِ",
         "englishName": "Al-Ma'aarij",
         "englishNameTranslation": "The Ascending Stairways",
+        "search_keywords":["surah Al-Ma'aarij", "surah Ma'aarij", "Al-Ma'aarij", "Ma'aarij"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -60368,6 +60560,7 @@
         "name": "سُورَةُ نُوحٍ",
         "englishName": "Nooh",
         "englishNameTranslation": "Noah",
+        "search_keywords":["surah Nooh", "surah Noah", "Nooh", "Noah"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -60686,6 +60879,7 @@
         "name": "سُورَةُ الجِنِّ",
         "englishName": "Al-Jinn",
         "englishNameTranslation": "The Jinn",
+        "search_keywords":["surah Al-Jinn", "surah The Jinn", "Al-Jinn", "The Jinn"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -61004,6 +61198,7 @@
         "name": "سُورَةُ المُزَّمِّلِ",
         "englishName": "Al-Muzzammil",
         "englishNameTranslation": "The Enshrouded One",
+        "search_keywords":["surah Al-Muzzammil", "surah Muzzammil", "Al-Muzzammil", "Muzzammil"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -61234,6 +61429,7 @@
         "name": "سُورَةُ المُدَّثِّرِ",
         "englishName": "Al-Muddaththir",
         "englishNameTranslation": "The Cloaked One",
+        "search_keywords": ["surah Al-Muddaththir", "surah Muddaththir", "Al-Muddaththir", "Muddaththir", "mudassir", "mudhassir"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -61860,6 +62056,7 @@
         "name": "سُورَةُ القِيَامَةِ",
         "englishName": "Al-Qiyaama",
         "englishNameTranslation": "The Resurrection",
+        "search_keywords": ["surah Al-Qiyaama", "surah Qiyaama", "Al-Qiyaama", "Qiyaama", "al qiyamah", "qiyamah"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -62311,6 +62508,7 @@
         "englishName": "Al-Insaan",
         "englishNameTranslation": "Man",
         "revelationType": "Medinan",
+        "search_keywords": ["surah Al-Insaan", "surah Insaan", "Al-Insaan", "Insaan"],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -62661,6 +62859,7 @@
         "name": "سُورَةُ المُرۡسَلَاتِ",
         "englishName": "Al-Mursalaat",
         "englishNameTranslation": "The Emissaries",
+          "search_keywords": ["surah Al-Mursalaat", "surah Mursalaat", "Al-Mursalaat", "Mursalaat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -63221,6 +63420,7 @@
         "name": "سُورَةُ النَّبَإِ",
         "englishName": "An-Naba",
         "englishNameTranslation": "The Announcement",
+          "search_keywords": ["surah An-Naba", "surah Naba", "An-Naba", "Naba"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -63671,6 +63871,7 @@
         "name": "سُورَةُ النَّازِعَاتِ",
         "englishName": "An-Naazi'aat",
         "englishNameTranslation": "Those who drag forth",
+          "search_keywords": ["surah An-Naazi'aat", "surah Naazi'aat", "An-Naazi'aat", "Naazi'aat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -64187,6 +64388,7 @@
         "name": "سُورَةُ عَبَسَ",
         "englishName": "Abasa",
         "englishNameTranslation": "He frowned",
+          "search_keywords": ["surah Abasa", "surah Abasa", "Abasa"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -64659,6 +64861,7 @@
         "name": "سُورَةُ التَّكۡوِيرِ",
         "englishName": "At-Takwir",
         "englishNameTranslation": "The Overthrowing",
+          "search_keywords": ["surah At-Takwir", "surah Takwir", "At-Takwir", "Takwir"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -64988,6 +65191,7 @@
         "name": "سُورَةُ الانفِطَارِ",
         "englishName": "Al-Infitaar",
         "englishNameTranslation": "The Cleaving",
+          "search_keywords": ["surah Al-Infitaar", "surah Infitaar", "Al-Infitaar", "Infitaar"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -65207,6 +65411,7 @@
         "name": "سُورَةُ المُطَفِّفِينَ",
         "englishName": "Al-Mutaffifin",
         "englishNameTranslation": "Defrauding",
+          "search_keywords": ["surah Al-Mutaffifin", "surah Mutaffifin", "Al-Mutaffifin", "Mutaffifin"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -65613,6 +65818,7 @@
         "name": "سُورَةُ الانشِقَاقِ",
         "englishName": "Al-Inshiqaaq",
         "englishNameTranslation": "The Splitting Open",
+          "search_keywords": ["surah Al-Inshiqaaq", "surah Inshiqaaq", "Al-Inshiqaaq", "Inshiqaaq"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -65902,6 +66108,7 @@
         "name": "سُورَةُ البُرُوجِ",
         "englishName": "Al-Burooj",
         "englishNameTranslation": "The Constellations",
+          "search_keywords": ["surah Al-Burooj", "surah Burooj", "Al-Burooj", "Burooj"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -66154,6 +66361,7 @@
         "name": "سُورَةُ الطَّارِقِ",
         "englishName": "At-Taariq",
         "englishNameTranslation": "The Morning Star",
+          "search_keywords": ["surah At-Taariq", "surah Taariq", "At-Taariq", "Taariq"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -66351,6 +66559,7 @@
         "name": "سُورَةُ الأَعۡلَىٰ",
         "englishName": "Al-A'laa",
         "englishNameTranslation": "The Most High",
+          "search_keywords": ["surah Al-A'laa", "surah A'laa", "Al-A'laa", "A'laa"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -66570,6 +66779,7 @@
         "name": "سُورَةُ الغَاشِيَةِ",
         "englishName": "Al-Ghaashiya",
         "englishNameTranslation": "The Overwhelming",
+          "search_keywords": ["surah Al-Ghaashiya", "surah Ghaashiya", "Al-Ghaashiya", "Ghaashiya"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -66866,6 +67076,7 @@
         "name": "سُورَةُ الفَجۡرِ",
         "englishName": "Al-Fajr",
         "englishNameTranslation": "The Dawn",
+          "search_keywords": ["surah Al-Fajr", "surah Fajr", "Al-Fajr", "Fajr"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -67206,6 +67417,7 @@
         "name": "سُورَةُ البَلَدِ",
         "englishName": "Al-Balad",
         "englishNameTranslation": "The City",
+          "search_keywords": ["surah Al-Balad", "surah Balad", "Al-Balad", "Balad"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -67436,6 +67648,7 @@
         "name": "سُورَةُ الشَّمۡسِ",
         "englishName": "Ash-Shams",
         "englishNameTranslation": "The Sun",
+          "search_keywords": ["surah Ash-Shams", "surah Shams", "Ash-Shams", "Shams"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -67611,6 +67824,7 @@
         "name": "سُورَةُ اللَّيۡلِ",
         "englishName": "Al-Lail",
         "englishNameTranslation": "The Night",
+          "search_keywords": ["surah Al-Lail", "surah Lail", "Al-Lail", "Lail"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -67852,6 +68066,7 @@
         "name": "سُورَةُ الضُّحَىٰ",
         "englishName": "Ad-Dhuhaa",
         "englishNameTranslation": "The Morning Hours",
+          "search_keywords": ["surah Ad-Dhuhaa", "surah Dhuhaa", "Ad-Dhuhaa", "Dhuhaa"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -67983,6 +68198,7 @@
         "name": "سُورَةُ الشَّرۡحِ",
         "englishName": "Ash-Sharh",
         "englishNameTranslation": "The Consolation",
+          "search_keywords": ["surah Ash-Sharh", "surah Sharh", "Ash-Sharh", "Sharh"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68081,6 +68297,7 @@
         "name": "سُورَةُ التِّينِ",
         "englishName": "At-Tin",
         "englishNameTranslation": "The Fig",
+          "search_keywords": ["surah At-Tin", "surah Tin", "At-Tin", "Tin"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68180,6 +68397,7 @@
         "englishName": "Al-Alaq",
         "englishNameTranslation": "The Clot",
         "revelationType": "Meccan",
+        "search_keywords": ["surah Al-Alaq", "surah Alaq", "Al-Alaq", "Alaq"],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -68402,6 +68620,7 @@
         "name": "سُورَةُ القَدۡرِ",
         "englishName": "Al-Qadr",
         "englishNameTranslation": "The Power, Fate",
+          "search_keywords": ["surah Al-Qadr", "surah Qadr", "Al-Qadr", "Qadr"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68467,6 +68686,7 @@
         "name": "سُورَةُ البَيِّنَةِ",
         "englishName": "Al-Bayyina",
         "englishNameTranslation": "The Evidence",
+        "search_keywords": ["surah Al-Bayyina", "surah Bayyina", "Al-Bayyina", "Bayyina"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68565,6 +68785,7 @@
         "name": "سُورَةُ الزَّلۡزَلَةِ",
         "englishName": "Az-Zalzala",
         "englishNameTranslation": "The Earthquake",
+        "search_keywords": ["surah Az-Zalzala", "surah Zalzala", "Az-Zalzala", "Zalzala"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68663,6 +68884,7 @@
         "name": "سُورَةُ العَادِيَاتِ",
         "englishName": "Al-Aadiyaat",
         "englishNameTranslation": "The Chargers",
+        "search_keywords": ["surah Al-Aadiyaat", "surah Aadiyaat", "Al-Aadiyaat", "Aadiyaat"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68794,6 +69016,7 @@
         "name": "سُورَةُ القَارِعَةِ",
         "englishName": "Al-Qaari'a",
         "englishNameTranslation": "The Calamity",
+        "search_keywords": ["surah Al-Qaari'a", "surah Qaari'a", "Al-Qaari'a", "Qaari'a"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -68925,6 +69148,7 @@
         "name": "سُورَةُ التَّكَاثُرِ",
         "englishName": "At-Takaathur",
         "englishNameTranslation": "Competition",
+        "search_keywords": ["surah At-Takaathur", "surah Takaathur", "At-Takaathur", "Takaathur"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69023,6 +69247,7 @@
         "name": "سُورَةُ العَصۡرِ",
         "englishName": "Al-Asr",
         "englishNameTranslation": "The Declining Day, Epoch",
+        "search_keywords": ["surah Al-Asr", "surah Asr", "Al-Asr", "Asr"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69067,6 +69292,7 @@
         "englishName": "Al-Humaza",
         "englishNameTranslation": "The Traducer",
         "revelationType": "Meccan",
+        "search_keywords": ["surah Al-Humaza", "surah Humaza", "Al-Humaza", "Humaza"],
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
           {
@@ -69175,6 +69401,7 @@
         "name": "سُورَةُ الفِيلِ",
         "englishName": "Al-Fil",
         "englishNameTranslation": "The Elephant",
+        "search_keywords": ["surah Al-Fil", "surah Fil", "Al-Fil", "Fil"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69240,6 +69467,7 @@
         "name": "سُورَةُ قُرَيۡشٍ",
         "englishName": "Quraish",
         "englishNameTranslation": "Quraysh",
+        "search_keywords": ["surah Quraish", "surah Quraish", "Quraish", "Quraish"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69294,6 +69522,7 @@
         "name": "سُورَةُ المَاعُونِ",
         "englishName": "Al-Maa'un",
         "englishNameTranslation": "Almsgiving",
+        "search_keywords": ["surah Al-Maa'un", "surah Maa'un", "Al-Maa'un", "Maa'un"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69381,6 +69610,7 @@
         "name": "سُورَةُ الكَوۡثَرِ",
         "englishName": "Al-Kawthar",
         "englishNameTranslation": "Abundance",
+        "search_keywords": ["surah Al-Kawthar", "surah Kawthar", "Al-Kawthar", "Kawthar", "kawser", "kawsar", "kavser", "kavsar"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69424,6 +69654,7 @@
         "name": "سُورَةُ الكَافِرُونَ",
         "englishName": "Al-Kaafiroon",
         "englishNameTranslation": "The Disbelievers",
+        "search_keywords": ["surah Al-Kaafiroon", "surah Kaafiroon", "Al-Kaafiroon", "Kaafiroon"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69500,6 +69731,7 @@
         "name": "سُورَةُ النَّصۡرِ",
         "englishName": "An-Nasr",
         "englishNameTranslation": "Divine Support",
+        "search_keywords": ["surah An-Nasr", "surah Nasr", "An-Nasr", "Nasr"],
         "revelationType": "Medinan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69543,6 +69775,7 @@
         "name": "سُورَةُ المَسَدِ",
         "englishName": "Al-Masad",
         "englishNameTranslation": "The Palm Fibre",
+        "search_keywords": ["surah Al-Masad", "surah Masad", "Al-Masad", "Masad"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69608,6 +69841,7 @@
         "name": "سُورَةُ الإِخۡلَاصِ",
         "englishName": "Al-Ikhlaas",
         "englishNameTranslation": "Sincerity",
+        "search_keywords": ["surah Al-Ikhlaas", "surah Ikhlaas", "Al-Ikhlaas", "Ikhlaas"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69662,6 +69896,7 @@
         "name": "سُورَةُ الفَلَقِ",
         "englishName": "Al-Falaq",
         "englishNameTranslation": "The Dawn",
+        "search_keywords": ["surah Al-Falaq", "surah Falaq", "Al-Falaq", "Falaq"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [
@@ -69727,6 +69962,7 @@
         "name": "سُورَةُ النَّاسِ",
         "englishName": "An-Naas",
         "englishNameTranslation": "Mankind",
+        "search_keywords": ["surah An-Naas", "surah Naas", "An-Naas", "Naas"],
         "revelationType": "Meccan",
          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ",
         "ayahs": [

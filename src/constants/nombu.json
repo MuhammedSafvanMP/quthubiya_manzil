@@ -4,6 +4,7 @@
     "heading_arabic": "الإثنين والخميس",
     "heading_malayalam": "തിങ്കളും വ്യാഴവും",
     "description": "ആഴ്ചതോറും തിങ്കളാഴ്ചയും വ്യാഴാഴ്ചയും നോമ്പെടുക്കൽ സുന്നത്താണ്.",
+    "search_keywords": ["thinkal", "vyazham", "thinkal vyazham", "thinkal fasting", "vyazham fasting", "thinkal vyazham fasting"],
     "niyyah": [
       {
         "type": "Monday Fasting Niyyah",
@@ -27,6 +28,7 @@
     "heading_arabic": "أيام البيض",
     "heading_malayalam": "അയ്യാമുൽ ബീദ് / വെളുത്ത ദിനങ്ങൾ",
     "description": "ഓരോ ചാന്ദ്രമാസത്തിലെയും 13, 14, 15 തീയതികൾ (പൗർണമി ദിനങ്ങൾ).",
+    "search_keywords": ["ayyamul bidh", "ayyamul", "bidh", "nombu", "fasting"],
     "niyyah": [
       {
         "type": "Ayyamul Bidh Fasting Niyyah",
@@ -43,6 +45,7 @@
     "heading_arabic": "يوم عاشوراء وتاسوعاء",
     "heading_malayalam": "ആശൂറാ, താസൂആ നോമ്പുകൾ",
     "description": "മുഹറം മാസത്തിലെ 10-ാം ദിവസവും (ആശൂറാ), അതിനോടൊപ്പം 9-ാം ദിവസവും (താസൂആ).",
+    "search_keywords": ["ashura", "tasua", "ashura tasua", "ashura fasting", "tasua fasting", "ashura tasua fasting", "thasura", "thasua", "thasura thasua", "thasura fasting", "thasua fasting", "thasura thasua fasting"],
     "niyyah": [
       {
         "type": "Tasua Fasting Niyyah (Muharram 9)",
@@ -66,6 +69,7 @@
     "heading_arabic": "يوم عرفة",
     "heading_malayalam": "അറഫ നോമ്പ്",
     "description": "ദുൽഹിജ്ജ മാസം 9-ാം തീയതി (ഹജ്ജ് ദിനം).",
+    "search_keywords": ["arafah", "arafa", "arafah fasting", "arafa fasting", "arafah fast", "arafa fast"],
     "niyyah": [
       {
         "type": "Arafah Fasting Niyyah (Nafl)",
@@ -89,6 +93,7 @@
     "heading_arabic": "ستة من شوال",
     "heading_malayalam": "ശവ്വാലിലെ ആറ് നോമ്പ്",
     "description": "റമദാൻ കഴിഞ്ഞുള്ള ശവ്വാൽ മാസത്തിൽ നോൽക്കുന്ന ആറു ദിവസത്തെ നോമ്പ്.",
+    "search_keywords": ["shawwal", "six fasts", "shawwal fasts", "sawwal"],
     "niyyah": [
       {
         "type": "Six Fasts of Shawwal Niyyah",
@@ -105,6 +110,7 @@
     "heading_arabic": "ليلة المعراج",
     "heading_malayalam": "മിഅ്റാജ് ദിനത്തിലെ നോമ്പ്",
     "description": "റജബ് മാസം 27-ാം തീയതിയിലെ നോമ്പ്.",
+    "search_keywords": ["miraj", "miraj fasting", "miraj fast", "rajab 27", "rajab fasting", "rajab fast"],
     "niyyah": [
       {
         "type": "Miraj Fasting Niyyah (Rajab 27)",
@@ -121,6 +127,7 @@
     "heading_arabic": "نصف شعبان",
     "heading_malayalam": "ശഅ്ബാൻ പതിനഞ്ചിലെ നോമ്പ്",
     "description": "ശഅ്ബാൻ മാസത്തിന്റെ പകുതിയിലെ (ബറാഅത്ത് രാവിന് ശേഷമുള്ള പകൽ) നോമ്പ്.",
+    "search_keywords": ["shaban", "mid-shaban", "shaban fasting", "shaban fast", "saban"],
     "niyyah": [
       {
         "type": "Mid-Shaban Fasting Niyyah (Baraah Fasting)",
@@ -136,6 +143,7 @@
     "id": 8,
     "heading_arabic": "أذكار رمضان",
     "heading_malayalam": "റമദാൻ ദിക്റുകൾ ",
+    "search_keywords": ["ramadan dhikr", "ramadan supplications", "ramadan duas", "ramadan prayers", "ramalan"],
     "supplications": [
       {
         "id": 1,
@@ -199,6 +207,7 @@
     "id": 9,
     "heading_arabic": "أيام يحرم فيها الصيام",
     "heading_malayalam": "നോമ്പ് നിഷിദ്ധമായ ദിനങ്ങൾ",
+    "search_keywords": ["prohibited fasting days", "prohibited fasting", "prohibited days", "nombu nishiddha dinangal", "nombu nishiddha"],
     "prohibited_days": [
       {
         "id": 1,
